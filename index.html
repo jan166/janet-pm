@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Hyoju Cheong — a journal of shipping AI products</title>
-<meta name="description" content="Portfolio of Hyoju Cheong — AI Product Manager at NAVER. Selected work in AI products, ad sales, growth programs, and live events, 2021–present."/>
+<title>Hyoju Cheong — product managing to agentic coding</title>
+<meta name="description" content="Portfolio of Hyoju Cheong — Product Manager at NAVER and agentic engineer. From product strategy (30M+ users, $25M+ revenue) to AI agents she designs, orchestrates, and codes herself."/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Serif:ital@0;1&family=Zen+Kaku+Gothic+Antique:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -456,6 +456,59 @@
   }
   html[lang="ko"] .hero-sub,
   html[lang="ja"] .hero-sub { font-style: normal; }
+
+  /* Narrative arc — PM → technical depth → agentic coding */
+  .hero-arc {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: 14px;
+    margin: 34px auto 0;
+    max-width: 880px;
+    flex-wrap: wrap;
+  }
+  .arc-step {
+    flex: 1 1 210px;
+    max-width: 256px;
+    background: var(--paper);
+    border: 0.5px solid var(--paper-edge);
+    border-radius: 10px;
+    padding: 16px 18px;
+    text-align: left;
+    box-shadow: 0 8px 24px rgba(91,63,59,0.08), 0 1px 0 rgba(43,24,22,0.04);
+  }
+  .arc-k {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--coral);
+    margin-bottom: 6px;
+  }
+  .arc-t {
+    font-family: var(--serif);
+    font-size: 19px;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+    margin-bottom: 5px;
+    line-height: 1.2;
+  }
+  .arc-p {
+    font-size: 12.5px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+  }
+  .arc-sep {
+    align-self: center;
+    color: var(--coral);
+    font-size: 20px;
+    flex: 0 0 auto;
+  }
+  @media (max-width: 760px) {
+    .arc-sep { display: none; }
+    .arc-step { max-width: 100%; flex-basis: 100%; }
+  }
+
   .hero-meta {
     display: inline-flex;
     gap: 10px;
@@ -938,11 +991,12 @@
     justify-self: center;
     filter: drop-shadow(0 4px 8px rgba(0,0,0,0.22));
   }
-  .block-str .photo-ph, .block-wcup .photo-ph {
+  .block-str .photo-ph, .block-wcup .photo-ph, .block-site .photo-ph {
     aspect-ratio: 5/3.4;
     display: flex; align-items: center; justify-content: center;
   }
-  .block-str, .block-wcup {
+  .block-site { cursor: default; }
+  .block-str, .block-wcup, .block-site {
     grid-column: span 2;
     display: grid;
     grid-template-columns: 0.45fr 1fr 32px;
@@ -1373,7 +1427,7 @@
     <div class="nav-links">
       <a href="#/work" class="nav-link" data-route="work" data-i18n="nav.work">Work</a>
       <a href="#/about" class="nav-link" data-route="about" data-i18n="nav.about">About</a>
-      <a href="#/side" class="nav-link" data-route="side" data-i18n="nav.side">Side Project</a>
+      <a href="#/side" class="nav-link" data-route="side" data-i18n="nav.side">Agentic Lab</a>
       <a href="#/joy" class="nav-link" data-route="joy" data-i18n="nav.joy">Joy</a>
     </div>
     <div class="nav-actions">
@@ -1405,14 +1459,33 @@
 
   <!-- ========= HERO ========= -->
   <section class="hero">
-    <h1 data-i18n-html="hero.title">Read it, <em>see it</em>,<br/>ship it.</h1>
-    <p class="hero-sub" data-i18n="hero.sub">An annotated bibliography of AI products, growth programs, and the occasional live event — shipped by Hyoju Cheong between 2021 and today.</p>
+    <h1 data-i18n-html="hero.title">Product managing<br/>to <em>agentic coding.</em></h1>
+    <p class="hero-sub" data-i18n="hero.sub">Product Manager at NAVER who ships strategy and code. 30M+ users · $25M+ revenue · a KRW 30B Olympic sell-out — and a fleet of AI agents I designed, orchestrated, and coded myself, running in production every day.</p>
     <div class="hero-meta">
-      <span><span class="dot"></span><span data-i18n="hero.role">AI Product Manager</span></span>
+      <span><span class="dot"></span><span data-i18n="hero.role">PM · Agentic Engineer</span></span>
       <span>·</span>
       <span data-i18n="hero.location">NAVER, Seoul</span>
       <span>·</span>
       <span>KR · EN · ES · JA</span>
+    </div>
+    <div class="hero-arc" aria-label="Career arc">
+      <div class="arc-step">
+        <div class="arc-k" data-i18n="hero.arc.a1.k">Chapter 01</div>
+        <div class="arc-t" data-i18n="hero.arc.a1.t">Product sense</div>
+        <div class="arc-p" data-i18n="hero.arc.a1.p">Pricing, GTM, enterprise sales — $25M+ in revenue moved.</div>
+      </div>
+      <div class="arc-sep" aria-hidden="true">→</div>
+      <div class="arc-step">
+        <div class="arc-k" data-i18n="hero.arc.a2.k">Chapter 02</div>
+        <div class="arc-t" data-i18n="hero.arc.a2.t">Technical depth</div>
+        <div class="arc-p" data-i18n="hero.arc.a2.p">Datasets, model pipelines, camera ISPs — taken apart by hand.</div>
+      </div>
+      <div class="arc-sep" aria-hidden="true">→</div>
+      <div class="arc-step">
+        <div class="arc-k" data-i18n="hero.arc.a3.k">Chapter 03</div>
+        <div class="arc-t" data-i18n="hero.arc.a3.t">Agentic coding</div>
+        <div class="arc-p" data-i18n="hero.arc.a3.p">AI agents designed, orchestrated, shipped — and used every day.</div>
+      </div>
     </div>
   </section>
 
@@ -1592,36 +1665,49 @@
           </a>
         </div>
 
-        <!-- STR — SALES TREND REPORT (internal automation) -->
-        <div class="block block-str" data-category="sales" data-report="reports/str-generator.html">
+        <!-- STR — SALES TREND REPORT (agentic system) -->
+        <div class="block block-str" data-category="agentic" data-report="reports/str-generator.html">
           <div class="photo-ph ph-tomato">
             <span class="block-emoji" aria-hidden="true">📈</span>
           </div>
           <div>
-            <div class="block-kicker" data-i18n="blocks.str.kicker">Internal automation</div>
+            <div class="block-kicker" data-i18n="blocks.str.kicker">Agentic system · in production</div>
             <div class="block-meta"><b>NAVER · Sales Planning</b><span>·</span><span>2026 —</span></div>
-            <h3 class="block-title" data-i18n="blocks.str.title">Sales Trend Report — a monthly market read, automated.</h3>
-            <p class="block-body" data-i18n="blocks.str.body">A monthly sales-side intelligence report I lead end-to-end: T/T/E framework, 8 topics per issue, parsed from a single Google Sheet and published to a static hub. First issue hit 86% open rate inside the org.</p>
+            <h3 class="block-title" data-i18n="blocks.str.title">Sales Trend Report — an agent that writes the monthly market read.</h3>
+            <p class="block-body" data-i18n="blocks.str.body">I designed the T/T/E editorial framework as a PM, then built the machine that runs it: a pipeline that parses 8 topics per issue from a single Google Sheet, generates the report, and publishes it to a static hub — no hands in the loop. First issue hit an 86% open rate inside the org.</p>
           </div>
           <a class="arrow-link" aria-label="Open report">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M8 7h9v9"/></svg>
           </a>
         </div>
 
-        <!-- WORLD CUP ALERT SYSTEM (internal automation) -->
-        <div class="block block-wcup" data-category="sales" data-report="reports/worldcup-alert.html">
+        <!-- WORLD CUP ALERT SYSTEM (agentic system) -->
+        <div class="block block-wcup" data-category="agentic" data-highlight="1" data-report="reports/worldcup-alert.html">
           <div class="photo-ph ph-grass">
             <span class="block-emoji" aria-hidden="true">⚽</span>
           </div>
           <div>
-            <div class="block-kicker" data-i18n="blocks.wcup.kicker">Internal automation</div>
+            <div class="block-kicker" data-i18n="blocks.wcup.kicker">Agentic system · in production</div>
             <div class="block-meta"><b>NAVER · Sales Planning</b><span>·</span><span>2026 —</span></div>
-            <h3 class="block-title" data-i18n="blocks.wcup.title">World Cup alert system — chasing the unanswered, automatically.</h3>
-            <p class="block-body" data-i18n="blocks.wcup.body">A local Mac cron polling NAVER Works mail every 15 minutes, surfacing unanswered World Cup sponsorship threads and pushing catch-up digests via Telegram. Built so a sales lead never loses a thread inside a 400-mail backlog.</p>
+            <h3 class="block-title" data-i18n="blocks.wcup.title">World Cup alert — an agent that never loses a thread.</h3>
+            <p class="block-body" data-i18n="blocks.wcup.body">A sales lead was drowning in a 400-mail backlog, so I built the agent I couldn't buy: a local cron polls NAVER Works mail every 15 minutes, detects unanswered World Cup sponsorship threads, and pushes catch-up digests to Telegram. Designed, coded, and deployed end-to-end by me — zero threads dropped since.</p>
           </div>
           <a class="arrow-link" aria-label="Open report">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M8 7h9v9"/></svg>
           </a>
+        </div>
+
+        <!-- THIS SITE — AGENTIC-CODED PORTFOLIO (meta) -->
+        <div class="block block-site" data-category="agentic" data-highlight="1">
+          <div class="photo-ph ph-deep">
+            <span class="block-emoji" aria-hidden="true">🤖</span>
+          </div>
+          <div>
+            <div class="block-kicker" data-i18n="blocks.site.kicker">Agentic system · meta</div>
+            <div class="block-meta"><b>Self-initiated · Claude Code</b><span>·</span><span>2026 —</span></div>
+            <h3 class="block-title" data-i18n="blocks.site.title">This site — a portfolio that proves its own thesis.</h3>
+            <p class="block-body" data-i18n="blocks.site.body">Spec'd like a PM, built by orchestrating coding agents: a 4-language content model in a single JSON, an inline editor that commits straight to GitHub, a Decap CMS admin, and a Cloudflare Worker handling OAuth. No frameworks, no build step — designed, directed, and shipped through agentic coding sessions.</p>
+          </div>
         </div>
 
         <!-- SENSETIME PATENT RESEARCH -->
@@ -1706,13 +1792,13 @@
   <!-- ========= ABOUT ========= -->
   <section class="about-strip" id="about">
     <div>
-      <h2 data-i18n-html="about.title">A note from <em>the author.</em></h2>
+      <h2 data-i18n-html="about.title">About — <em>the PM who codes the agents.</em></h2>
     </div>
     <div>
-      <p data-i18n="about.p1">I'm a product manager at NAVER, working at the intersection of advertising strategy and applied AI. Before this, I spent almost four years at NAVER CLOUD shipping computer vision SDKs and enterprise RAG platforms to over 30 million users.</p>
-      <p data-i18n="about.p2">I care about products that move business metrics — revenue, retention, market share — and about the quiet operational work that gets them there. I speak Korean, English, Japanese, and Spanish, and have worked across Korea, Japan, Mexico, Spain, and the Dominican Republic.</p>
+      <p data-i18n="about.p1">I started as a product manager who could sell — pricing vision-AI SDKs, closing enterprise clients, selling out an Olympic ad inventory. Four years at NAVER CLOUD shipping computer-vision SDKs and an enterprise RAG platform to 30M+ users taught me to take the machine apart: datasets, eval design, retrieval pipelines, even camera ISPs.</p>
+      <p data-i18n="about.p2">Now I close the loop myself: when I see a problem worth solving, I design the agent, orchestrate the system, and ship the code — report generators, inbox watchdogs, this very site. Strategy and execution in one person. Korean · English · Japanese · Spanish; worked across KR, JP, MX, ES, DO.</p>
       <div class="about-tags">
-        <span>RAG / LLM</span><span>Computer Vision</span><span>B2B GTM</span>
+        <span>Agent Orchestration</span><span>Claude Code · MCP</span><span>RAG / LLM</span><span>Computer Vision</span><span>B2B GTM</span>
         <span data-i18n="about.tag.rev">Revenue Diagnostics</span>
         <span data-i18n="about.tag.cohort">Cohort Analysis</span>
         <span data-i18n="about.tag.sales">Enterprise Sales</span>
@@ -1726,20 +1812,20 @@
     <h3 data-i18n="toolkit.head">— the working kit —</h3>
     <div class="toolkit-grid">
       <div class="tk-col">
-        <h4 data-i18n="toolkit.c1.h">Product &amp; Planning</h4>
-        <p data-i18n="toolkit.c1.p">Roadmap shaping · User journey mapping · Competitive matrix · Pricing strategy · Go-to-market · PRD &amp; spec writing</p>
+        <h4 data-i18n="toolkit.c1.h">Product &amp; Strategy</h4>
+        <p data-i18n="toolkit.c1.p">Roadmap shaping · Pricing strategy · Go-to-market · Competitive matrix · User journey mapping · PRD &amp; spec writing</p>
       </div>
       <div class="tk-col">
         <h4 data-i18n="toolkit.c2.h">AI &amp; Data</h4>
-        <p data-i18n="toolkit.c2.p">RAG pipelines · Prompt engineering · LLM evaluation (A/B qualitative) · HCX / OpenAI / Claude · Dataset planning &amp; QA</p>
+        <p data-i18n="toolkit.c2.p">RAG pipelines · Prompt &amp; context engineering · LLM evaluation design · Dataset planning &amp; QA · HCX / OpenAI / Claude</p>
       </div>
       <div class="tk-col">
-        <h4 data-i18n="toolkit.c3.h">Commercial</h4>
-        <p data-i18n="toolkit.c3.p">Revenue diagnostics · Cohort analysis · Enterprise B2B sales · Vendor &amp; contract negotiation · Joint sales packaging</p>
+        <h4 data-i18n="toolkit.c3.h">Agentic Engineering</h4>
+        <p data-i18n="toolkit.c3.p">Agent design &amp; orchestration · Claude Code · MCP · Python · JavaScript · Cron &amp; webhook pipelines · GitHub API · Cloudflare Workers · Telegram bots</p>
       </div>
       <div class="tk-col">
-        <h4 data-i18n="toolkit.c4.h">Craft</h4>
-        <p data-i18n="toolkit.c4.p">SQL · Figma · Tableau · Notion · Confluence · Cross-cultural storytelling (KR · EN · ES · JA)</p>
+        <h4 data-i18n="toolkit.c4.h">Commercial &amp; Craft</h4>
+        <p data-i18n="toolkit.c4.p">Revenue diagnostics · Enterprise B2B sales · Vendor &amp; contract negotiation · SQL · Figma · Tableau · Cross-cultural storytelling (KR · EN · JA · ES)</p>
       </div>
     </div>
   </section>
@@ -1749,9 +1835,9 @@
   <!-- ========= PAGE: SIDE PROJECT ========= -->
   <main class="page-view" id="page-side" data-page="side" hidden>
     <section class="page-hero">
-      <div class="page-hero-kicker" data-i18n="side.kicker">— Side Projects —</div>
-      <h1 data-i18n-html="side.title">Tools I built for myself,<br/><em>then for the team.</em></h1>
-      <p data-i18n="side.sub">Lightweight automations and dashboards that started as personal itches and became infrastructure others rely on.</p>
+      <div class="page-hero-kicker" data-i18n="side.kicker">— The Agentic Lab —</div>
+      <h1 data-i18n-html="side.title">Agents I design, orchestrate,<br/><em>and ship myself.</em></h1>
+      <p data-i18n="side.sub">Not 'AI-assisted tools' — working systems with schedulers, retrieval, and delivery loops, running in production. Each one started as a problem a PM would spec; each one shipped because I could code it.</p>
     </section>
     <section class="side-grid" id="side-grid">
       <article class="side-card" data-report="reports/tomato-dashboard.html">
@@ -1849,8 +1935,8 @@
         </ul>
       </div>
       <div class="foot-cta">
-        <h3 data-i18n="footer.cta.h">More work, shipping soon.</h3>
-        <p data-i18n="footer.cta.p">Drop an email to be first to see new project write-ups as they go live.</p>
+        <h3 data-i18n="footer.cta.h">The next agent is already running.</h3>
+        <p data-i18n="footer.cta.p">Drop an email to be first when new systems and write-ups go live.</p>
         <form class="foot-form" onsubmit="event.preventDefault(); this.querySelector('input').value=''; this.querySelector('input').placeholder= (window.__i18n && window.__i18n.footer.cta.thanks) || 'Thanks — talk soon ✿';">
           <input type="email" placeholder="your@email.com" data-i18n-placeholder="footer.cta.placeholder" required/>
           <button type="submit" title="Subscribe">
@@ -1896,14 +1982,14 @@
   let activeTab = 'highlights';
   let activeLang = 'en';
 
-  // ============ Side tabs (Highlights / AI Product / AI Data / Ad Sales / Ad Growth) ============
+  // ============ Side tabs (Highlights / AI Products / Data & Models / Commercial / Agentic Systems) ============
   // Mapping: tab id → predicate against block dataset
   const TAB_DEFS = [
     { id: 'highlights', i18n: 'highlights', match: b => b.dataset.highlight === '1' },
-    { id: 'ai-product', i18n: 'ai_product', match: b => b.dataset.category === 'ai' },
-    { id: 'ai-data',    i18n: 'ai_data',    match: b => b.dataset.category === 'data' },
-    { id: 'ad-sales',   i18n: 'ad_sales',   match: b => b.dataset.category === 'sales' || b.dataset.category === 'events' },
-    { id: 'ad-growth',  i18n: 'ad_growth',  match: b => b.dataset.category === 'growth' }
+    { id: 'product',    i18n: 'product',    match: b => b.dataset.category === 'ai' },
+    { id: 'data',       i18n: 'data',       match: b => b.dataset.category === 'data' },
+    { id: 'commercial', i18n: 'commercial', match: b => b.dataset.category === 'sales' || b.dataset.category === 'events' || b.dataset.category === 'growth' },
+    { id: 'agentic',    i18n: 'agentic',    match: b => b.dataset.category === 'agentic' }
   ];
 
   function tabsFor(lang) {

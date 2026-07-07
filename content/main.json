@@ -19,10 +19,10 @@
       "es": "Sobre mí"
     },
     "side": {
-      "en": "Side Project",
-      "ko": "사이드 프로젝트",
-      "ja": "サイドプロジェクト",
-      "es": "Proyectos personales"
+      "en": "Agentic Lab",
+      "ko": "에이전틱 랩",
+      "ja": "エージェンティックラボ",
+      "es": "Lab agéntico"
     },
     "joy": {
       "en": "Joy",
@@ -45,28 +45,90 @@
   },
   "hero": {
     "title": {
-      "en": "AI products that<br/><em>move revenue.</em>",
-      "ko": "프로덕트의 A to Z를&nbsp;<br/>경험한 기획자입니다.",
-      "ja": "売上を動かす<br/><em>AIプロダクト。</em>",
-      "es": "Productos de IA que<br/><em>mueven ingresos.</em>"
+      "en": "Product managing<br/>to <em>agentic coding.</em>",
+      "ko": "프로덕트 매니징에서<br/><em>에이전틱 코딩으로.</em>",
+      "ja": "プロダクトマネジメントから<br/><em>エージェンティックコーディングへ。</em>",
+      "es": "Del product management<br/>al <em>agentic coding.</em>"
     },
     "sub": {
-      "en": "Product Manager at NAVER. 30M+ users shipped · $25M+ revenue unlocked · KRW 30B Olympic sell-out · NIST FRVT world #6.",
-      "ko": "네이버 프로덕트 매니저. 3천만 유저가 쓰는 AI 프로덕트를 만들고, 매출 $25M+ · 밀라노 올림픽 300억 원 완판 · NIST FRVT 세계 6위의 성과를 기록했습니다.",
-      "ja": "NAVERプロダクトマネージャー。3,000万人のユーザー · 売上$25M+ · ミラノ五輪300億ウォン完売 · NIST FRVT世界6位。",
-      "es": "Product Manager en NAVER. 30M+ usuarios · $25M+ en ingresos · 30 000M KRW en los JJ.OO. de Milán · 6.º mundial en NIST FRVT."
+      "en": "Product Manager at NAVER who ships strategy and code. 30M+ users · $25M+ revenue · a KRW 30B Olympic sell-out — and a fleet of AI agents I designed, orchestrated, and coded myself, running in production every day.",
+      "ko": "전략과 코드를 모두 출시하는 네이버 프로덕트 매니저. 3천만 유저 · $25M+ 매출 · 300억 원 올림픽 완판 — 그리고 직접 설계하고 코딩해서 매일 실제로 돌아가고 있는 AI 에이전트들.",
+      "ja": "戦略とコードの両方を出荷するNAVERのプロダクトマネージャー。3,000万ユーザー · 売上$25M+ · 五輪300億ウォン完売 — そして自ら設計・オーケストレーション・実装し、毎日本番稼働しているAIエージェント群。",
+      "es": "Product Manager en NAVER que entrega estrategia y código. 30M+ usuarios · $25M+ en ingresos · 30 000M KRW vendidos en los JJ.OO. — y una flota de agentes de IA que diseñé, orquesté y programé yo misma, en producción cada día."
     },
     "role": {
-      "en": "AI Product Manager",
-      "ko": "AI 프로덕트 매니저",
-      "ja": "AIプロダクトマネージャー",
-      "es": "Product Manager de IA"
+      "en": "PM · Agentic Engineer",
+      "ko": "PM · 에이전틱 엔지니어",
+      "ja": "PM · エージェンティックエンジニア",
+      "es": "PM · Ingeniera agéntica"
     },
     "location": {
       "en": "NAVER, Seoul",
       "ko": "네이버 · 서울",
       "ja": "NAVER · ソウル",
       "es": "NAVER, Seúl"
+    },
+    "arc": {
+      "a1": {
+        "k": {
+          "en": "Chapter 01",
+          "ko": "Chapter 01",
+          "ja": "Chapter 01",
+          "es": "Capítulo 01"
+        },
+        "t": {
+          "en": "Product sense",
+          "ko": "프로덕트 감각",
+          "ja": "プロダクトセンス",
+          "es": "Product sense"
+        },
+        "p": {
+          "en": "Pricing, GTM, enterprise sales — $25M+ in revenue moved.",
+          "ko": "프라이싱 · GTM · 엔터프라이즈 세일즈 — $25M+의 매출을 움직였습니다.",
+          "ja": "プライシング · GTM · エンタープライズセールス — $25M+の売上を動かした。",
+          "es": "Precios, GTM, ventas enterprise — $25M+ en ingresos movidos."
+        }
+      },
+      "a2": {
+        "k": {
+          "en": "Chapter 02",
+          "ko": "Chapter 02",
+          "ja": "Chapter 02",
+          "es": "Capítulo 02"
+        },
+        "t": {
+          "en": "Technical depth",
+          "ko": "기술적 깊이",
+          "ja": "技術的な深さ",
+          "es": "Profundidad técnica"
+        },
+        "p": {
+          "en": "Datasets, model pipelines, camera ISPs — taken apart by hand.",
+          "ko": "데이터셋 · 모델 파이프라인 · 카메라 ISP까지, 직접 뜯어서 이해했습니다.",
+          "ja": "データセット · モデルパイプライン · カメラISPまで、自らの手で分解した。",
+          "es": "Datasets, pipelines de modelos, ISP de cámaras — desarmados a mano."
+        }
+      },
+      "a3": {
+        "k": {
+          "en": "Chapter 03",
+          "ko": "Chapter 03",
+          "ja": "Chapter 03",
+          "es": "Capítulo 03"
+        },
+        "t": {
+          "en": "Agentic coding",
+          "ko": "에이전틱 코딩",
+          "ja": "エージェンティックコーディング",
+          "es": "Agentic coding"
+        },
+        "p": {
+          "en": "AI agents designed, orchestrated, shipped — and used every day.",
+          "ko": "AI 에이전트를 설계하고, 오케스트레이션하고, 출시해서 매일 씁니다.",
+          "ja": "AIエージェントを設計し、オーケストレーションし、出荷して毎日使っている。",
+          "es": "Agentes de IA diseñados, orquestados, lanzados — y en uso diario."
+        }
+      }
     }
   },
   "sidetabs": {
@@ -76,29 +138,29 @@
       "ja": "Highlights",
       "es": "Highlights"
     },
-    "ai_product": {
-      "en": "AI Product",
+    "product": {
+      "en": "AI Products",
       "ko": "AI 프로덕트",
       "ja": "AIプロダクト",
       "es": "Productos de IA"
     },
-    "ai_data": {
-      "en": "AI Data",
-      "ko": "AI 데이터",
-      "ja": "AIデータ",
-      "es": "Datos de IA"
+    "data": {
+      "en": "Data & Models",
+      "ko": "데이터 & 모델",
+      "ja": "データ & モデル",
+      "es": "Datos y modelos"
     },
-    "ad_sales": {
-      "en": "Ad Sales",
-      "ko": "광고 세일즈",
-      "ja": "広告セールス",
-      "es": "Ventas de publicidad"
+    "commercial": {
+      "en": "Commercial",
+      "ko": "비즈니스",
+      "ja": "コマーシャル",
+      "es": "Comercial"
     },
-    "ad_growth": {
-      "en": "Ad Growth",
-      "ko": "광고 그로스",
-      "ja": "広告グロース",
-      "es": "Crecimiento publicitario"
+    "agentic": {
+      "en": "Agentic Systems",
+      "ko": "에이전틱 시스템",
+      "ja": "エージェンティックシステム",
+      "es": "Sistemas agénticos"
     }
   },
   "filters": {
@@ -141,22 +203,22 @@
   },
   "masthead": {
     "volume": {
-      "en": "— Volume 04 · Portfolio —",
-      "ko": "— Volume 04 · 포트폴리오 —",
-      "ja": "— Volume 04 · Portfolio —",
-      "es": "— Volumen 04 · Portafolio —"
+      "en": "— Volume 05 · PM → Agentic Coder —",
+      "ko": "— Volume 05 · PM → Agentic Coder —",
+      "ja": "— Volume 05 · PM → Agentic Coder —",
+      "es": "— Volumen 05 · PM → Agentic Coder —"
     },
     "issue": {
-      "en": "Spring 2026",
-      "ko": "Spring 2026",
-      "ja": "Spring 2026",
-      "es": "Primavera 2026"
+      "en": "Summer 2026",
+      "ko": "Summer 2026",
+      "ja": "Summer 2026",
+      "es": "Verano 2026"
     },
     "right": {
-      "en": "— selected work, 2021 — 2026 —",
-      "ko": "— selected work, 2021 — 2026 —",
-      "ja": "— selected work, 2021 — 2026 —",
-      "es": "— trabajo seleccionado, 2021 — 2026 —"
+      "en": "— one arc, 2021 — 2026 —",
+      "ko": "— one arc, 2021 — 2026 —",
+      "ja": "— one arc, 2021 — 2026 —",
+      "es": "— un arco, 2021 — 2026 —"
     }
   },
   "folio": {
@@ -176,10 +238,10 @@
   "blocks": {
     "eyed": {
       "kicker": {
-        "en": "Flagship",
-        "ko": "대표 프로젝트",
-        "ja": "代表作",
-        "es": "Proyecto insignia"
+        "en": "Flagship — where the arc begins",
+        "ko": "대표 프로젝트 — 서사의 시작",
+        "ja": "代表作 — 物語の始まり",
+        "es": "Proyecto insignia — donde empieza el arco"
       },
       "title": {
         "en": "Clova EyeD — ¥319M revenue, NIST FRVT world #6.",
@@ -188,10 +250,10 @@
         "es": "Clova EyeD — ¥319M en ingresos, 6.º en NIST FRVT."
       },
       "lead": {
-        "en": "The eKYC SDK behind Japan's top payments apps. 165% of FY25 budget. Adopted by PayPay, LINE Pay, Liquid, DNP, and 15+ enterprise clients.",
-        "ko": "일본 주요 결제 앱의 eKYC 엔진이 된 얼굴 인식 SDK. FY25 예산 대비 165%를 달성했고, PayPay · LINE Pay · Liquid · DNP 등 엔터프라이즈 15곳 이상에 도입되었습니다.",
-        "ja": "日本の主要決済アプリのeKYCを支える顔認識SDK。FY25予算165%達成。PayPay · LINE Pay · Liquid · DNPなどエンタープライズ15社が導入。",
-        "es": "El SDK de eKYC detrás de las principales apps de pagos de Japón. 165% del presupuesto FY25. Adoptado por PayPay, LINE Pay, Liquid, DNP y 15+ clientes empresariales."
+        "en": "Japan's eKYC market was exploding, and NAVER had a world-class face-recognition model with no product around it. I packaged the model into an SDK business — pricing, NIST benchmark strategy, enterprise onboarding — and drove it into PayPay, LINE Pay, Liquid, DNP, and 15+ enterprise clients, at 165% of the FY25 budget.",
+        "ko": "일본 eKYC 시장이 폭발하던 시점, 네이버에는 세계 최상위 얼굴인식 모델만 있고 '프로덕트'가 없었습니다. 모델을 SDK 비즈니스로 패키징하고 — 프라이싱, NIST 벤치마크 전략, 엔터프라이즈 온보딩까지 — PayPay · LINE Pay · Liquid · DNP 등 15개 이상 기업 도입, FY25 예산 대비 165%를 만들었습니다.",
+        "ja": "日本のeKYC市場が急拡大する中、NAVERには世界トップクラスの顔認識モデルはあっても『プロダクト』がなかった。モデルをSDKビジネスとしてパッケージし — プライシング、NISTベンチマーク戦略、エンタープライズオンボーディングまで — PayPay · LINE Pay · Liquid · DNPなど15社以上に導入、FY25予算比165%を達成。",
+        "es": "El mercado de eKYC en Japón explotaba y NAVER tenía un modelo de reconocimiento facial de clase mundial sin producto alrededor. Lo empaqueté como negocio de SDK — precios, estrategia de benchmark NIST, onboarding enterprise — y lo llevé a PayPay, LINE Pay, Liquid, DNP y 15+ clientes, al 165% del presupuesto FY25."
       },
       "stat1": {
         "en": "FY24 Revenue",
@@ -220,10 +282,10 @@
     },
     "rag": {
       "kicker": {
-        "en": "In development",
-        "ko": "진행 중",
-        "ja": "開発中",
-        "es": "En desarrollo"
+        "en": "The turn — strategy meets systems",
+        "ko": "전환점 — 전략에서 시스템으로",
+        "ja": "転換点 — 戦略からシステムへ",
+        "es": "El giro — de estrategia a sistemas"
       },
       "title": {
         "en": "RAG Platform — NCP's enterprise RAG PaaS.",
@@ -232,10 +294,10 @@
         "es": "RAG Platform — RAG PaaS empresarial de NCP."
       },
       "body": {
-        "en": "5-service pipeline (Document · Retrieval · Orchestration · Evaluation · Console). Benched 15+ global competitors (Mindbreeze, Lucidworks, Elastic, Kendra, Vertex AI). Ran A/B qualitative eval on 18 queries — new orchestrator won 9 to 1.",
-        "ko": "Document · Retrieval · Orchestration · Evaluation · Console 5개 서비스로 구성된 파이프라인을 설계했습니다. 글로벌 경쟁사 15곳(Mindbreeze · Lucidworks · Elastic · Kendra · Vertex AI)을 매트릭스로 분석하고, 18개 쿼리 A/B 정성 평가에서 신규 오케스트레이터가 9:1로 우위를 보이며 v1.0 로드맵을 확정했습니다.",
-        "ja": "Document · Retrieval · Orchestration · Evaluation · Consoleの5サービスパイプライン。グローバル競合15社（Mindbreeze · Lucidworks · Elastic · Kendra · Vertex AI）をマトリックス分析。18クエリのA/B定性評価で新オーケストレーターが9対1で勝利。",
-        "es": "Pipeline de 5 servicios (Document · Retrieval · Orchestration · Evaluation · Console). Benchmark de 15+ competidores globales (Mindbreeze, Lucidworks, Elastic, Kendra, Vertex AI). Evaluación A/B cualitativa en 18 consultas — el nuevo orquestador ganó 9 a 1."
+        "en": "Designing a RAG PaaS forced the question every AI PM eventually faces: do you actually understand the system you're specifying? I architected the 5-service pipeline (Document · Retrieval · Orchestration · Evaluation · Console), benched 15+ global competitors (Mindbreeze, Lucidworks, Elastic, Kendra, Vertex AI), and ran the 18-query A/B evaluation myself — the new orchestrator won 9 to 1 and set the v1.0 roadmap.",
+        "ko": "RAG PaaS를 설계하면서, 모든 AI PM이 결국 마주치는 질문을 만났습니다 — 내가 스펙을 쓰고 있는 이 시스템을, 정말 이해하고 있는가? Document · Retrieval · Orchestration · Evaluation · Console 5개 서비스 파이프라인을 직접 아키텍처링하고, 글로벌 경쟁사 15곳(Mindbreeze · Lucidworks · Elastic · Kendra · Vertex AI)을 벤치마킹했으며, 18개 쿼리 A/B 평가를 직접 돌려 신규 오케스트레이터의 9:1 우위로 v1.0 로드맵을 확정했습니다.",
+        "ja": "RAG PaaSの設計は、すべてのAI PMがいずれ直面する問いを突きつけた — 自分がスペックを書いているシステムを、本当に理解しているのか。5サービスパイプライン（Document · Retrieval · Orchestration · Evaluation · Console）を自ら設計し、グローバル競合15社を分析、18クエリのA/B評価を自分で回して、新オーケストレーターの9対1の勝利でv1.0ロードマップを確定。",
+        "es": "Diseñar un RAG PaaS me obligó a la pregunta que todo PM de IA enfrenta tarde o temprano: ¿de verdad entiendes el sistema que especificas? Arquitecté el pipeline de 5 servicios (Document · Retrieval · Orchestration · Evaluation · Console), comparé 15+ competidores globales y ejecuté yo misma la evaluación A/B de 18 consultas — el nuevo orquestador ganó 9 a 1 y fijó el roadmap v1.0."
       },
       "stat1": {
         "en": "Services",
@@ -258,10 +320,10 @@
     },
     "launcher": {
       "kicker": {
-        "en": "New",
-        "ko": "신규",
-        "ja": "新規",
-        "es": "Nuevo"
+        "en": "Agent UX",
+        "ko": "에이전트 UX",
+        "ja": "エージェントUX",
+        "es": "UX de agentes"
       },
       "title": {
         "en": "Launcher (shook) — ⌘+E → every workplace answer.",
@@ -270,10 +332,10 @@
         "es": "Launcher (shook) — ⌘+E → cualquier respuesta laboral."
       },
       "body": {
-        "en": "Desktop AI assistant. One shortcut searches files, Slack, Wiki, Connect, HR. HCX handles grounded questions. v0.5 shipped 5-source search. v0.6 added HCX. v1.0 wires RAG Platform for enterprise-grade grounding.",
-        "ko": "데스크탑 AI 어시스턴트. 단축키 하나로 파일 · 슬랙 · 위키 · 커넥트 · 사원정보를 통합 검색하고, HCX로 출처가 있는 답변을 받습니다. v0.5에서 5개 소스 통합 검색, v0.6에서 HCX 연결을 출시했고, v1.0에서 RAG Platform 연동을 통해 엔터프라이즈급 그라운딩을 붙입니다.",
-        "ja": "デスクトップAIアシスタント。ショートカット一つでファイル · Slack · Wiki · Connect · 社員情報を検索、HCXが根拠のある回答を生成。v0.5で統合検索（5ソース）、v0.6でHCX接続、v1.0でRAG Platform連携によるエンタープライズグラウンディング。",
-        "es": "Asistente de IA de escritorio. Un atajo busca archivos, Slack, Wiki, Connect y RR. HH.; HCX responde preguntas con fundamento. v0.5 lanzó búsqueda integrada (5 fuentes). v0.6 añadió HCX. v1.0 conectará RAG Platform para grounding empresarial."
+        "en": "A desktop AI assistant where the hard part isn't the model — it's the orchestration. One shortcut fans out across files, Slack, Wiki, Connect, and HR data, then routes grounded questions to HCX. I designed the retrieval-to-answer journey, shipped 5-source search in v0.5 and HCX in v0.6, and wired v1.0 into RAG Platform for enterprise-grade grounding.",
+        "ko": "모델보다 오케스트레이션이 어려운 데스크탑 AI 어시스턴트. 단축키 하나가 파일 · 슬랙 · 위키 · 커넥트 · 사원정보로 동시에 뻗어나가고, 근거가 필요한 질문은 HCX로 라우팅됩니다. 검색부터 답변까지의 여정을 설계해 v0.5 통합 검색과 v0.6 HCX 연결을 출시했고, v1.0에서 RAG Platform을 연동해 엔터프라이즈급 그라운딩을 붙입니다.",
+        "ja": "難しいのはモデルではなくオーケストレーション — というデスクトップAIアシスタント。ショートカット一つでファイル · Slack · Wiki · Connect · 社員情報に同時展開し、根拠が必要な質問はHCXへルーティング。検索から回答までのジャーニーを設計し、v0.5で統合検索、v0.6でHCX、v1.0でRAG Platform連携によるエンタープライズグラウンディング。",
+        "es": "Un asistente de IA de escritorio donde lo difícil no es el modelo — es la orquestación. Un atajo se despliega sobre archivos, Slack, Wiki, Connect y RR. HH., y enruta las preguntas con fundamento a HCX. Diseñé el viaje de búsqueda a respuesta: v0.5 lanzó búsqueda en 5 fuentes, v0.6 añadió HCX y v1.0 conecta el RAG Platform para grounding empresarial."
       },
       "caption": {
         "en": "Launcher (shook) · ⌘+E desktop assistant",
@@ -284,10 +346,10 @@
     },
     "milan": {
       "kicker": {
-        "en": "Cover story",
-        "ko": "커버 스토리",
-        "ja": "表紙の記事",
-        "es": "Portada"
+        "en": "Cover story — product sense at full scale",
+        "ko": "커버 스토리 — 프로덕트 감각의 실전",
+        "ja": "表紙の記事 — プロダクトセンスの実戦",
+        "es": "Portada — product sense a plena escala"
       },
       "title": {
         "en": "Milan 2026 — KRW 30B sold in one window.",
@@ -302,10 +364,10 @@
         "es": "22 anunciantes · NAVER × JTBC · inventario olímpico."
       },
       "body": {
-        "en": "Led the joint sales package for the Milano–Cortina Winter Games. Built pricing ladders, discount logic, and the end-to-end exception playbook. Sell-out landed around KRW 30B (~$23M).",
-        "ko": "밀라노-코르티나 동계올림픽 공동 세일즈 패키지를 주도했습니다. 가격 계단, 할인 로직, 후반부 예외 케이스까지 모두 정리해 최종 약 300억 원(~$23M) 규모로 완판했습니다.",
-        "ja": "ミラノ · コルティナ冬季五輪の共同セールスパッケージを主導。価格階層、ディスカウントロジック、終盤の例外ケースまで整理。最終的に約300億ウォン（約$23M）で完売。",
-        "es": "Lideré el paquete de venta conjunta para los Juegos de Invierno de Milán–Cortina. Armé las escalas de precios, la lógica de descuentos y el playbook de excepciones. Sell-out ~30 000M KRW (~$23M)."
+        "en": "A one-shot market with no second window: the Milano–Cortina Winter Games. I led the joint NAVER × JTBC sales package — designed the pricing ladders and discount logic, wrote the exception playbook for the final stretch, and closed 22 advertisers for a sell-out around KRW 30B (~$23M).",
+        "ko": "두 번째 기회가 없는 단 한 번의 판매 윈도우 — 밀라노·코르티나 동계올림픽. 네이버 × JTBC 공동 세일즈 패키지를 리드하며 가격 사다리와 할인 로직을 설계하고, 막판 예외 케이스 플레이북까지 직접 썼습니다. 광고주 22곳을 닫아 약 300억 원(~$23M) 완판으로 마무리.",
+        "ja": "二度目のチャンスがない一度きりの販売ウィンドウ — ミラノ · コルティナ冬季五輪。NAVER × JTBC共同セールスパッケージを主導し、価格ラダーとディスカウントロジックを設計、終盤の例外ケースプレイブックまで自ら執筆。広告主22社をクローズし、約300億ウォン（約$23M）で完売。",
+        "es": "Un mercado de una sola oportunidad, sin segunda ventana: los Juegos de Invierno de Milán–Cortina. Lideré el paquete conjunto NAVER × JTBC — diseñé las escalas de precios y la lógica de descuentos, escribí el playbook de excepciones del tramo final y cerré 22 anunciantes para un sell-out de ~30 000M KRW (~$23M)."
       },
       "stat1": {
         "en": "Advertisers",
@@ -358,10 +420,10 @@
         "es": "Vendedores de Shopping — 4% → 11% de postulación."
       },
       "body": {
-        "en": "0→1 onboarding for 3,000+ NAVER Shopping sellers. Multi-channel funnel, data-led messaging rewrites. 2.75× lift in end-to-end conversion.",
-        "ko": "네이버 쇼핑 셀러 3,000명 이상을 대상으로 한 0→1 온보딩 프로그램. 멀티채널 퍼널을 설계하고 데이터 기반으로 메시징을 다시 쓰는 방식으로 end-to-end 전환률을 2.75배 끌어올렸습니다.",
-        "ja": "NAVER Shoppingセラー3,000社以上を対象にした0→1オンボーディング。マルチチャネルファネルとデータ駆動のメッセージング改善で、エンドツーエンドCVR 2.75倍。",
-        "es": "Onboarding 0→1 para 3.000+ vendedores de NAVER Shopping. Embudo multicanal, mensajes reescritos con datos. 2,75× de aumento en conversión end-to-end."
+        "en": "A 0→1 onboarding program for 3,000+ NAVER Shopping sellers. I rebuilt the funnel channel by channel, rewrote the messaging from the data up, and lifted end-to-end conversion 2.75× — apply rate from 4% to 11%.",
+        "ko": "네이버 쇼핑 셀러 3,000명 이상을 위한 0→1 온보딩 프로그램. 퍼널을 채널 단위로 다시 설계하고 데이터를 근거로 메시징을 처음부터 다시 써서, end-to-end 전환율을 2.75배(신청률 4% → 11%) 끌어올렸습니다.",
+        "ja": "NAVER Shoppingセラー3,000社以上のための0→1オンボーディング。ファネルをチャネル単位で再設計し、データを根拠にメッセージングを書き直して、エンドツーエンドCVRを2.75倍（申請率4% → 11%）に。",
+        "es": "Un programa de onboarding 0→1 para 3.000+ vendedores de NAVER Shopping. Reconstruí el embudo canal por canal, reescribí los mensajes desde los datos y elevé la conversión end-to-end 2,75× — tasa de postulación del 4% al 11%."
       },
       "caption": {
         "en": "NAVER Shopping · Seller onboarding",
@@ -384,10 +446,10 @@
         "es": "DAN25 Biz Lounge — 200 socios, 90 minutos."
       },
       "body": {
-        "en": "Partner event rebuilt in 4 months with a 20-person ops crew. Two core messages, three teams, one run-of-show that held end to end.",
-        "ko": "4개월에 걸쳐 다시 설계한 파트너 이벤트. 오퍼레이션 크루 20명과 함께 핵심 메시지 2개, 협업 팀 3곳으로 구성된 런오브쇼를 운영해 90분 내내 흔들림 없이 마무리했습니다.",
-        "ja": "4か月かけて再設計したパートナーイベント。20名のオペレーションクルー、2つのコアメッセージ、3チーム、最後まで崩れなかった進行表。",
-        "es": "Evento para socios reconstruido en 4 meses con un equipo operativo de 20 personas. Dos mensajes clave, tres equipos, un run of show que se sostuvo de principio a fin."
+        "en": "Rebuilt a 200-partner event in 4 months: two core messages, three teams, a 20-person ops crew — and a run-of-show I wrote and called live, 90 minutes without a wobble.",
+        "ko": "파트너 200명 이벤트를 4개월 만에 다시 설계했습니다. 핵심 메시지 2개, 협업 팀 3곳, 오퍼레이션 크루 20명 — 런오브쇼를 직접 쓰고 현장에서 콜하며 90분을 흔들림 없이 끌고 갔습니다.",
+        "ja": "パートナー200名のイベントを4か月で再設計。コアメッセージ2つ、3チーム、20名のオペレーションクルー — 進行表を自ら書き、現場でコールしながら90分間、一度も崩れなかった。",
+        "es": "Reconstruí un evento de 200 socios en 4 meses: dos mensajes clave, tres equipos, un crew operativo de 20 personas — y un run of show que escribí y dirigí en vivo, 90 minutos sin un solo tropiezo."
       },
       "caption": {
         "en": "DAN25 · Biz Lounge, Seoul",
@@ -410,10 +472,10 @@
         "es": "Dataset MIDV — diseñar un set de evaluación para IDs no publicables."
       },
       "body": {
-        "en": "Dissected MIDV-500 / MIDV-2019 (700+ clips, 50 ID types) to derive five evaluation axes — resolution, lighting, blur, focus, reflection — that became Clova EyeD's eval set and vendor data spec.",
-        "ko": "학계가 만든 MIDV-500 / MIDV-2019 (700+ 클립 · 50종 ID)를 해체해 화질·조명·블러·포커스·반사 5개 평가축을 도출, Clova EyeD 내부 평가셋과 외주 데이터 사양의 근거로 이식했습니다.",
-        "ja": "MIDV-500 / MIDV-2019(700+クリップ・50種ID)を解体し、解像度・照明・ブラー・フォーカス・反射の5軸を導出。Clova EyeD 評価セットと外注データ仕様の根拠に。",
-        "es": "Disección de MIDV-500 / MIDV-2019 (700+ clips, 50 tipos de ID) para derivar cinco ejes de evaluación — resolución, iluminación, desenfoque, enfoque, reflejo — que alimentaron el set de evaluación y las especs de proveedor de Clova EyeD."
+        "en": "You can't ship face-ID products on data you're not allowed to see. I dissected MIDV-500 / MIDV-2019 (700+ clips, 50 ID types) and derived five evaluation axes — resolution, lighting, blur, focus, reflection — that became Clova EyeD's eval set and the spec every data vendor had to build against.",
+        "ko": "볼 수도, 공개할 수도 없는 신분증 데이터 위에서 프로덕트를 만들어야 했습니다. MIDV-500 / MIDV-2019(700+ 클립 · 50종 ID)를 해체해 화질 · 조명 · 블러 · 포커스 · 반사 5개 평가축을 도출했고, 이것이 Clova EyeD의 내부 평가셋과 모든 외주 데이터 사양의 기준이 되었습니다.",
+        "ja": "見ることも公開することもできない身分証データの上でプロダクトを作らなければならなかった。MIDV-500 / MIDV-2019（700+クリップ・50種ID）を解体し、解像度・照明・ブラー・フォーカス・反射の5軸を導出。Clova EyeDの評価セットと、すべての外注データ仕様の基準になった。",
+        "es": "No puedes lanzar productos de face-ID sobre datos que no tienes permitido ver. Disequé MIDV-500 / MIDV-2019 (700+ clips, 50 tipos de ID) y derivé cinco ejes de evaluación — resolución, iluminación, desenfoque, enfoque, reflejo — que se convirtieron en el set de evaluación de Clova EyeD y en la spec de cada proveedor de datos."
       },
       "caption": {
         "en": "MIDV · public ID dataset breakdown",
@@ -436,10 +498,10 @@
         "es": "Benchmarking de Vertex AI — desarmar el MLOps de Google antes de dibujar el nuestro."
       },
       "body": {
-        "en": "Built an end-to-end PoC on Vertex AI (20-image AutoML, 22-image eval, ≈95% accuracy) and mapped 16+ features to in-house assets, flagging 8 gaps that became inputs for Flova planning.",
-        "ko": "Vertex AI 위에 End-to-End PoC를 직접 구축(20장 AutoML · 22장 평가 · ≈95%)하고, 16+ 기능을 사내 자산과 1:1로 매핑해 8건의 갭을 Flova 기획 입력으로 정리했습니다.",
-        "ja": "Vertex AI でエンドツーエンドPoC を構築(20枚AutoML・22枚評価・約95%)し、16+機能を社内資産と1:1マッピング。8件のギャップを Flova 企画の入力に。",
-        "es": "PoC end-to-end sobre Vertex AI (AutoML con 20 imágenes, evaluación con 22, ≈95%) y mapeo de 16+ funcionalidades contra activos internos; 8 gaps identificados como insumo para Flova."
+        "en": "Before drawing NAVER's in-house ML platform, I took Google's apart — built an end-to-end PoC on Vertex AI with my own hands (20-image AutoML, 22-image eval, ≈95% accuracy), mapped 16+ features one-to-one against internal assets, and turned 8 gaps into the inputs for Flova planning.",
+        "ko": "사내 ML 플랫폼을 그리기 전에 구글의 것을 먼저 뜯었습니다. Vertex AI 위에 End-to-End PoC를 직접 구축하고(20장 AutoML · 22장 평가 · ≈95%), 16개 이상의 기능을 사내 자산과 1:1로 매핑해, 8건의 갭을 Flova 기획의 입력으로 만들었습니다.",
+        "ja": "社内MLプラットフォームを描く前に、Googleのものを分解した。Vertex AI上にエンドツーエンドPoCを自ら構築し（20枚AutoML・22枚評価・約95%）、16+機能を社内資産と1:1マッピング。8件のギャップをFlova企画の入力に変えた。",
+        "es": "Antes de dibujar la plataforma ML interna de NAVER, desarmé la de Google — construí con mis propias manos un PoC end-to-end sobre Vertex AI (AutoML con 20 imágenes, evaluación con 22, ≈95%), mapeé 16+ funcionalidades una a una contra activos internos y convertí 8 gaps en insumos para Flova."
       },
       "caption": {
         "en": "Vertex AI · MLOps benchmark",
@@ -462,10 +524,10 @@
         "es": "Investigación de patentes de SenseTime — una taxonomía para leer a la competencia."
       },
       "body": {
-        "en": "A 4-domain × 8-category × 60+ keyword taxonomy so legal, modellers, and PM could request SenseTime patent scans in one shared vocabulary, and map Clova Eyes' jittering / AR / recognition pain points onto it.",
-        "ko": "법무 · 모델러 · 기획이 같은 분류표 위에서 특허 의뢰를 주고받도록, 4 도메인 × 8 세부 카테고리 × 60+ 영문 키워드 사전을 설계. Clova Eyes의 지터링 · AR · 얼굴 인식 난제를 그 위에 매핑했습니다.",
-        "ja": "法務・モデラー・PM が同じ分類表上で特許調査依頼をやり取りできるよう、4ドメイン×8サブカテゴリ×60+キーワードの辞書を設計。Clova Eyes の技術課題をその上にマッピング。",
-        "es": "Taxonomía de 4 dominios × 8 subcategorías × 60+ keywords para que legal, modelers y PM pidieran búsquedas de patentes de SenseTime en un vocabulario común, y mapearan los dolores técnicos de Clova Eyes sobre ella."
+        "en": "Designed a 4-domain × 8-category × 60+ keyword taxonomy so legal, modellers, and PM could commission SenseTime patent scans in one shared vocabulary — then mapped Clova Eyes' jittering / AR / recognition pain points onto it.",
+        "ko": "법무 · 모델러 · 기획이 같은 분류표 위에서 특허 조사를 주고받을 수 있도록, 4 도메인 × 8 세부 카테고리 × 60+ 영문 키워드 사전을 설계했습니다. 그 위에 Clova Eyes의 지터링 · AR · 얼굴 인식 난제를 직접 매핑했습니다.",
+        "ja": "法務・モデラー・PMが同じ分類表上で特許調査を依頼できるよう、4ドメイン×8サブカテゴリ×60+キーワードの辞書を設計。その上にClova Eyesのジッタリング · AR · 顔認識の難題をマッピングした。",
+        "es": "Diseñé una taxonomía de 4 dominios × 8 subcategorías × 60+ keywords para que legal, modelers y PM pudieran encargar búsquedas de patentes de SenseTime en un vocabulario común — y mapeé sobre ella los dolores técnicos de Clova Eyes."
       },
       "caption": {
         "en": "SenseTime · patent taxonomy",
@@ -488,10 +550,10 @@
         "es": "Vision Data Operations — cuatro tracks, un proceso estándar."
       },
       "body": {
-        "en": "Ran Face/Hair Segmentation · Hair Matte · Body Keypoints · Datatang QA in parallel. Stood up a 6-step task-agnostic process and an in-house PT pipeline so ops load didn't scale with contract count.",
-        "ko": "Segmentation · Hair Matte · Body Keypoints · Datatang 2차 검수 4개 트랙을 병렬 운영. 6-스텝 표준 프로세스와 사내 PT(시간제) 운영 파이프라인으로, 계약 수가 늘어도 운영 부담이 따라 늘지 않게 만들었습니다.",
-        "ja": "Segmentation・Hair Matte・Body Keypoints・Datatang 検収の4トラックを並行運営。6ステップの標準プロセスと社内PT パイプラインで、契約数に比例しない運用負荷を実現。",
-        "es": "Ejecución paralela de cuatro tracks (Face/Hair Segmentation · Hair Matte · Body Keypoints · QA de Datatang). Proceso estándar de 6 pasos y pipeline interno de PT para que la carga operativa no escalara con el número de contratos."
+        "en": "Ran four data tracks in parallel — Face/Hair Segmentation, Hair Matte, Body Keypoints, Datatang QA — and designed a 6-step task-agnostic process plus an in-house PT pipeline, so ops load stopped scaling with contract count. Systems thinking, before I ever called it that.",
+        "ko": "Segmentation · Hair Matte · Body Keypoints · Datatang 2차 검수 4개 트랙을 병렬 운영하며, 6단계 표준 프로세스와 사내 PT 파이프라인을 설계해 계약이 늘어도 운영 부담이 늘지 않게 만들었습니다. '시스템 설계'라고 부르기 전부터 하고 있던 시스템 설계입니다.",
+        "ja": "Segmentation・Hair Matte・Body Keypoints・Datatang検収の4トラックを並行運営。6ステップの標準プロセスと社内PTパイプラインを設計し、契約数に比例しない運用負荷を実現。『システム設計』と呼ぶ前からやっていたシステム設計だ。",
+        "es": "Ejecuté cuatro tracks de datos en paralelo — Face/Hair Segmentation, Hair Matte, Body Keypoints, QA de Datatang — y diseñé un proceso estándar de 6 pasos más un pipeline interno de PT, para que la carga operativa dejara de escalar con los contratos. Pensamiento de sistemas, antes de llamarlo así."
       },
       "caption": {
         "en": "Vision Data Ops · vendor + PT pipeline",
@@ -514,10 +576,10 @@
         "es": "Cámara e Image Processing — el preprocesamiento no empieza en software."
       },
       "body": {
-        "en": "Mapped the 5-stage preprocessing pipeline from sensor to model input, and cracked 1784 FaceSign's backlight detection failure with a dual-path fix — polarizing-film + RGB-Thermal hardware plus per-sample backlight annotation.",
-        "ko": "센서부터 모델 입력까지 5단계 전처리 파이프라인을 해체하고, 1784 FaceSign 카메라의 출퇴근 시간대 역광 검출 실패 이슈를 편광 필름 · RGB+Thermal 듀얼 하드웨어와 역광 데이터 개별 어노테이션의 이중 접근으로 해결했습니다.",
-        "ja": "センサーからモデル入力までの5段階前処理パイプラインを解体し、1784 FaceSign カメラの逆光検出失敗を偏光フィルム+RGB+Thermal ハードウェアと個別アノテーションの二重アプローチで解決。",
-        "es": "Mapeo del pipeline de preprocesamiento de 5 etapas desde sensor hasta entrada del modelo, y resolución del fallo de detección con contraluz en 1784 FaceSign mediante enfoque dual — hardware (filtro polarizador + RGB-Térmico) y anotación específica de contraluz."
+        "en": "Followed the pipeline below the software: mapped all five preprocessing stages from sensor to model input, then cracked 1784 FaceSign's rush-hour backlight failure with a dual-path fix — polarizing-film + RGB-Thermal hardware, and per-sample backlight annotation.",
+        "ko": "소프트웨어 아래의 파이프라인까지 따라 내려갔습니다. 센서부터 모델 입력까지 5단계 전처리 과정을 해체하고, 1784 FaceSign의 출퇴근 시간대 역광 검출 실패를 편광 필름 · RGB+Thermal 듀얼 하드웨어와 역광 데이터 개별 어노테이션의 이중 접근으로 해결했습니다.",
+        "ja": "ソフトウェアの下のパイプラインまで降りていった。センサーからモデル入力までの5段階前処理を解体し、1784 FaceSignの通勤時間帯の逆光検出失敗を、偏光フィルム+RGB+Thermalハードウェアと個別アノテーションの二重アプローチで解決。",
+        "es": "Seguí el pipeline por debajo del software: mapeé las cinco etapas de preprocesamiento desde el sensor hasta la entrada del modelo, y resolví el fallo de contraluz en hora punta de 1784 FaceSign con un enfoque dual — hardware (filtro polarizador + RGB-Térmico) y anotación de contraluz por muestra."
       },
       "caption": {
         "en": "Camera & ISP · 1784 FaceSign preprocessing",
@@ -548,42 +610,62 @@
     },
     "str": {
       "kicker": {
-        "en": "Internal automation",
-        "ko": "사내 자동화",
-        "ja": "社内自動化",
-        "es": "Automatización interna"
+        "en": "Agentic system · in production",
+        "ko": "에이전틱 시스템 · 운영 중",
+        "ja": "エージェンティックシステム · 稼働中",
+        "es": "Sistema agéntico · en producción"
       },
       "title": {
-        "en": "Sales Trend Report — a monthly market read, automated.",
-        "ko": "Sales Trend Report — 월간 시장 동향 리포트 자동 생성기.",
-        "ja": "Sales Trend Report — 月次マーケット動向レポートを自動生成。",
-        "es": "Sales Trend Report — un informe mensual del mercado, automatizado."
+        "en": "Sales Trend Report — an agent that writes the monthly market read.",
+        "ko": "Sales Trend Report — 월간 시장 리포트를 대신 써주는 에이전트.",
+        "ja": "Sales Trend Report — 月次マーケットレポートを代わりに書くエージェント。",
+        "es": "Sales Trend Report — un agente que escribe el informe mensual del mercado."
       },
       "body": {
-        "en": "A monthly sales-side intelligence report I lead end-to-end: T/T/E framework, 8 topics per issue, parsed from a single Google Sheet and published to a static hub. First issue hit 86% open rate inside the org.",
-        "ko": "T/T/E 프레임워크 기반 월간 세일즈 인텔리전스 리포트. 호당 토픽 8개를 Google Sheet에서 파싱해 정적 허브에 자동 발행하고, 첫 호 사내 열람률 86%를 기록했습니다.",
-        "ja": "T/T/Eフレームに基づく月次セールスインテリジェンスレポート。Google Sheetから8トピックをパースし静的ハブに自動公開、初号で社内開封率86%。",
-        "es": "Un informe mensual de inteligencia de ventas que lidero de punta a punta: marco T/T/E, 8 temas por edición, parseado desde una sola Google Sheet y publicado en un hub estático. La primera edición alcanzó 86% de apertura interna."
+        "en": "I designed the T/T/E editorial framework as a PM, then built the machine that runs it: a pipeline that parses 8 topics per issue from a single Google Sheet, generates the report, and publishes it to a static hub — no hands in the loop. First issue hit an 86% open rate inside the org.",
+        "ko": "T/T/E 편집 프레임워크는 PM으로서 설계하고, 그것을 돌리는 기계는 직접 만들었습니다. Google Sheet 하나에서 호당 8개 토픽을 파싱해 리포트를 생성하고 정적 허브에 자동 발행하는 파이프라인 — 사람 손이 들어가지 않습니다. 첫 호 사내 열람률 86%.",
+        "ja": "T/T/E編集フレームワークはPMとして設計し、それを回す機械は自分で作った。Google Sheet一枚から毎号8トピックをパースし、レポートを生成して静的ハブに自動公開するパイプライン — 人の手は入らない。初号の社内開封率86%。",
+        "es": "Diseñé el marco editorial T/T/E como PM y luego construí la máquina que lo ejecuta: un pipeline que parsea 8 temas por edición desde una sola Google Sheet, genera el informe y lo publica en un hub estático — sin manos en el proceso. Primera edición: 86% de apertura interna."
       }
     },
     "wcup": {
       "kicker": {
-        "en": "Internal automation",
-        "ko": "사내 자동화",
-        "ja": "社内自動化",
-        "es": "Automatización interna"
+        "en": "Agentic system · in production",
+        "ko": "에이전틱 시스템 · 운영 중",
+        "ja": "エージェンティックシステム · 稼働中",
+        "es": "Sistema agéntico · en producción"
       },
       "title": {
-        "en": "World Cup alert system — chasing the unanswered, automatically.",
-        "ko": "월드컵 미회신 알림 시스템 — 답을 기다리지 않고 먼저 챙기는 자동화.",
-        "ja": "ワールドカップ未回答アラート — 待つのではなく、先回りで拾う自動化。",
-        "es": "Sistema de alertas del Mundial — perseguir lo no respondido, automáticamente."
+        "en": "World Cup alert — an agent that never loses a thread.",
+        "ko": "월드컵 알림 — 스레드를 놓치지 않는 에이전트.",
+        "ja": "ワールドカップアラート — スレッドを取りこぼさないエージェント。",
+        "es": "Alerta del Mundial — un agente que nunca pierde un hilo."
       },
       "body": {
-        "en": "A local Mac cron polling NAVER Works mail every 15 minutes, surfacing unanswered World Cup sponsorship threads and pushing catch-up digests via Telegram. Built so a sales lead never loses a thread inside a 400-mail backlog.",
-        "ko": "로컬 Mac cron이 15분마다 네이버웍스 메일을 폴링하면서 미회신된 월드컵 스폰서십 스레드를 찾아내고, 텔레그램으로 캐치업 다이제스트를 보내주는 자동화. 400통이 쌓이는 받은편지함 속에서도 세일즈 리드가 한 건도 놓치지 않도록 설계했습니다.",
-        "ja": "ローカルMacのcronが15分ごとにNAVER Worksメールをポーリング、未回答のワールドカップスポンサーシップスレッドを抽出してTelegramでキャッチアップダイジェストを送信。400通の受信箱の中でもセールスリードが取りこぼさない設計。",
-        "es": "Un cron local en Mac sondea el correo de NAVER Works cada 15 minutos, detecta hilos no respondidos sobre patrocinios del Mundial y envía digests de seguimiento por Telegram. Diseñado para que un sales lead nunca pierda un hilo en una bandeja de 400 correos."
+        "en": "A sales lead was drowning in a 400-mail backlog, so I built the agent I couldn't buy: a local cron polls NAVER Works mail every 15 minutes, detects unanswered World Cup sponsorship threads, and pushes catch-up digests to Telegram. Designed, coded, and deployed end-to-end by me — zero threads dropped since.",
+        "ko": "400통씩 쌓이는 받은편지함에서 세일즈 리드가 스레드를 놓치고 있었습니다. 살 수 없다면 만들어야죠 — 로컬 cron이 15분마다 네이버웍스 메일을 폴링해 미회신 월드컵 스폰서십 스레드를 감지하고, 텔레그램으로 캐치업 다이제스트를 보냅니다. 설계부터 코드, 배포까지 전부 직접 — 이후 놓친 스레드는 0건입니다.",
+        "ja": "400通ずつ溜まる受信箱で、セールスリードがスレッドを見失っていた。買えないなら作るしかない — ローカルcronが15分ごとにNAVER Worksメールをポーリングし、未回答のワールドカップスポンサーシップスレッドを検知、Telegramにキャッチアップダイジェストを送信。設計からコード、デプロイまですべて自分で — 以来、取りこぼしたスレッドはゼロ。",
+        "es": "Un sales lead se ahogaba en una bandeja de 400 correos, así que construí el agente que no podía comprar: un cron local sondea el correo de NAVER Works cada 15 minutos, detecta hilos de patrocinio del Mundial sin responder y envía digests a Telegram. Diseñado, programado y desplegado de punta a punta por mí — cero hilos perdidos desde entonces."
+      }
+    },
+    "site": {
+      "kicker": {
+        "en": "Agentic system · meta",
+        "ko": "에이전틱 시스템 · 메타",
+        "ja": "エージェンティックシステム · メタ",
+        "es": "Sistema agéntico · meta"
+      },
+      "title": {
+        "en": "This site — a portfolio that proves its own thesis.",
+        "ko": "이 사이트 — 스스로 논지를 증명하는 포트폴리오.",
+        "ja": "このサイト — 自らの主張を証明するポートフォリオ。",
+        "es": "Este sitio — un portafolio que demuestra su propia tesis."
+      },
+      "body": {
+        "en": "Spec'd like a PM, built by orchestrating coding agents: a 4-language content model in a single JSON, an inline editor that commits straight to GitHub, a Decap CMS admin, and a Cloudflare Worker handling OAuth. No frameworks, no build step — designed, directed, and shipped through agentic coding sessions.",
+        "ko": "PM처럼 스펙을 쓰고, 코딩 에이전트를 오케스트레이션해서 만들었습니다. JSON 하나로 돌아가는 4개 언어 콘텐츠 모델, GitHub에 바로 커밋되는 인라인 에디터, Decap CMS 어드민, OAuth를 처리하는 Cloudflare Worker까지 — 프레임워크도 빌드 스텝도 없이, 에이전틱 코딩 세션으로 설계하고 지휘하고 출시했습니다.",
+        "ja": "PMとしてスペックを書き、コーディングエージェントをオーケストレーションして構築。JSON一枚で回る4言語コンテンツモデル、GitHubに直接コミットするインラインエディタ、Decap CMS管理画面、OAuthを処理するCloudflare Worker — フレームワークもビルドステップもなしに、エージェンティックコーディングセッションで設計・指揮・出荷した。",
+        "es": "Especificado como PM, construido orquestando agentes de código: un modelo de contenido en 4 idiomas en un solo JSON, un editor inline que hace commit directo a GitHub, un admin de Decap CMS y un Cloudflare Worker para OAuth. Sin frameworks ni build — diseñado, dirigido y lanzado en sesiones de agentic coding."
       }
     }
   },
@@ -597,22 +679,22 @@
   },
   "side": {
     "kicker": {
-      "en": "— Side Projects —",
-      "ko": "— 사이드 프로젝트 —",
-      "ja": "— サイドプロジェクト —",
-      "es": "— Proyectos personales —"
+      "en": "— The Agentic Lab —",
+      "ko": "— 에이전틱 랩 —",
+      "ja": "— エージェンティックラボ —",
+      "es": "— El laboratorio agéntico —"
     },
     "title": {
-      "en": "Tools I built for myself,<br/><em>then for the team.</em>",
-      "ko": "나를 위해 만든 도구,<br/><em>이제 팀이 함께 씁니다.</em>",
-      "ja": "自分のために作った道具が、<br/><em>チームの道具に。</em>",
-      "es": "Herramientas que hice para mí,<br/><em>luego para el equipo.</em>"
+      "en": "Agents I design, orchestrate,<br/><em>and ship myself.</em>",
+      "ko": "직접 설계하고, 오케스트레이션하고,<br/><em>출시하는 에이전트들.</em>",
+      "ja": "自ら設計し、オーケストレーションし、<br/><em>出荷するエージェントたち。</em>",
+      "es": "Agentes que diseño, orquesto<br/><em>y lanzo yo misma.</em>"
     },
     "sub": {
-      "en": "Lightweight automations and dashboards that started as personal itches and became infrastructure others rely on.",
-      "ko": "개인적인 불편에서 출발한 자동화와 대시보드가, 어느새 팀의 일상이 된 작은 인프라들.",
-      "ja": "個人的なかゆみから始まった自動化やダッシュボードが、いつしかチームの日常を支える小さなインフラに。",
-      "es": "Pequeñas automatizaciones y dashboards que nacieron de necesidades personales y terminaron siendo infraestructura compartida."
+      "en": "Not 'AI-assisted tools' — working systems with schedulers, retrieval, and delivery loops, running in production. Each one started as a problem a PM would spec; each one shipped because I could code it.",
+      "ko": "'AI를 활용한 툴'이 아니라, 스케줄러 · 검색 · 전달 루프를 갖추고 실제로 운영 중인 시스템들입니다. 모두 PM이라면 스펙으로 썼을 문제에서 출발했고, 직접 코딩할 수 있었기에 출시까지 갔습니다.",
+      "ja": "『AI活用ツール』ではなく、スケジューラー · 検索 · 配信ループを備えて実運用中のシステム。どれもPMならスペックに書いたであろう課題から始まり、自分でコーディングできたから出荷まで辿り着いた。",
+      "es": "No son 'herramientas asistidas por IA' — son sistemas funcionando en producción, con schedulers, retrieval y loops de entrega. Cada uno nació como un problema que un PM especificaría; cada uno se lanzó porque pude programarlo."
     },
     "tomato": {
       "kicker": {
@@ -622,16 +704,16 @@
         "es": "Infra personal · macOS · Python"
       },
       "title": {
-        "en": "Tomato Dashboard — a window into NAVER Works that actually fits my brain.",
-        "ko": "토마토 대시보드 — 내 머리 구조에 맞춰 다시 짠 NAVER Works 창.",
-        "ja": "Tomato Dashboard — 自分の頭の構造に合わせて作り直したNAVER Worksビュー。",
-        "es": "Tomato Dashboard — una vista de NAVER Works que sí encaja con mi cabeza."
+        "en": "Tomato Dashboard — mission control for NAVER Works, rebuilt to fit my brain.",
+        "ko": "토마토 대시보드 — 내 머리 구조에 맞춰 다시 만든 NAVER Works 관제탑.",
+        "ja": "Tomato Dashboard — 自分の頭の構造に合わせて作り直したNAVER Worksの管制塔。",
+        "es": "Tomato Dashboard — control de misión para NAVER Works, rehecho a la medida de mi cabeza."
       },
       "lead": {
-        "en": "A personal dashboard that pulls mail, calendar, tasks, and Wiki into one Pomodoro-paced view — built because the default UI buries what I need to act on.",
-        "ko": "메일·캘린더·할 일·위키를 한 화면에 모으고, 뽀모도로 리듬으로 다시 정리한 개인 대시보드. 기본 UI가 묻어버리는 액션 아이템을 다시 끄집어내기 위해 만들었습니다.",
-        "ja": "メール · カレンダー · タスク · Wikiを一画面にまとめ、ポモドーロのリズムで整理した個人ダッシュボード。デフォルトUIに埋もれるアクションを掘り起こすために作りました。",
-        "es": "Un dashboard personal que une correo, calendario, tareas y Wiki en una sola vista al ritmo de Pomodoro. Lo hice porque la UI por defecto sepulta lo que necesito accionar."
+        "en": "Mail, calendar, tasks, and Wiki unified into one Pomodoro-paced cockpit, polling every 15 minutes. Built because the default UI buries what needs action — and because waiting for someone else to fix it isn't a strategy.",
+        "ko": "메일 · 캘린더 · 할 일 · 위키를 15분 주기로 폴링해 뽀모도로 리듬의 조종석 하나로 통합했습니다. 기본 UI가 액션 아이템을 묻어버려서 — 그리고 누군가 고쳐주길 기다리는 건 전략이 아니라서 — 직접 만들었습니다.",
+        "ja": "メール · カレンダー · タスク · Wikiを15分間隔でポーリングし、ポモドーロのリズムのコックピット一つに統合。デフォルトUIがアクションを埋もれさせるから — そして誰かが直してくれるのを待つのは戦略ではないから — 自分で作った。",
+        "es": "Correo, calendario, tareas y Wiki unificados en una sola cabina al ritmo Pomodoro, con sondeo cada 15 minutos. Lo construí porque la UI por defecto entierra lo accionable — y porque esperar a que otro lo arregle no es una estrategia."
       },
       "stat1": {
         "en": "Surfaces unified",
@@ -654,10 +736,10 @@
     },
     "more": {
       "kicker": {
-        "en": "More coming",
-        "ko": "곧 추가됩니다",
-        "ja": "順次追加",
-        "es": "Más en camino"
+        "en": "The fleet is growing",
+        "ko": "함대는 계속 늘어납니다",
+        "ja": "艦隊は増え続ける",
+        "es": "La flota sigue creciendo"
       },
       "title": {
         "en": "Telegram voice → Claude bot · World Cup digest · Sales Trend Report generator",
@@ -666,10 +748,10 @@
         "es": "Bot de voz Telegram → Claude · Digest del Mundial · Generador de STR"
       },
       "body": {
-        "en": "Several small tools are in flight — write-ups land here as they ship.",
-        "ko": "몇 가지 작은 도구를 더 만들고 있습니다. 정리되는 대로 이 자리에 올라옵니다.",
-        "ja": "他にも小さなツールを作成中。まとまり次第ここに追加していきます。",
-        "es": "Hay más herramientas en marcha — irán apareciendo aquí a medida que se publiquen."
+        "en": "More agents are in flight — write-ups land here as each one ships.",
+        "ko": "몇 가지 에이전트를 더 만들고 있습니다. 하나씩 출시될 때마다 이 자리에 올라옵니다.",
+        "ja": "さらにいくつかのエージェントを製作中。出荷され次第ここに追加していく。",
+        "es": "Hay más agentes en marcha — irán apareciendo aquí a medida que se lancen."
       }
     }
   },
@@ -755,22 +837,22 @@
   },
   "about": {
     "title": {
-      "en": "About me — <em>AI PM with a revenue lens.</em>",
-      "ko": "<em>소개</em> — 매출을 보는 AI PM.",
-      "ja": "自己紹介 <em>— 売上を見るAI PM。</em>",
-      "es": "Sobre mí — <em>PM de IA con ojo comercial.</em>"
+      "en": "About — <em>the PM who codes the agents.</em>",
+      "ko": "<em>소개</em> — 에이전트를 직접 만드는 PM.",
+      "ja": "自己紹介 — <em>エージェントを自ら作るPM。</em>",
+      "es": "Sobre mí — <em>la PM que programa los agentes.</em>"
     },
     "p1": {
-      "en": "Product Manager at NAVER, at the intersection of advertising strategy and applied AI. Four years at NAVER CLOUD shipping computer vision SDKs and enterprise RAG platforms to 30M+ users.",
-      "ko": "네이버의 프로덕트 매니저로, 광고 전략과 응용 AI의 접점에서 일하고 있습니다. 그 전 4년간은 NAVER CLOUD에서 컴퓨터 비전 SDK와 엔터프라이즈 RAG 플랫폼을 3천만 명 이상의 유저에게 배포했습니다.",
-      "ja": "NAVERプロダクトマネージャー。広告戦略と応用AIの交差点で働いています。その前の4年間はNAVER CLOUDで、コンピュータビジョンSDKとエンタープライズRAGプラットフォームを3,000万人以上のユーザーに届けました。",
-      "es": "Product Manager en NAVER, en la intersección entre estrategia publicitaria e IA aplicada. Cuatro años previos en NAVER CLOUD entregando SDKs de visión por computadora y plataformas RAG empresariales a 30M+ usuarios."
+      "en": "I started as a product manager who could sell — pricing vision-AI SDKs, closing enterprise clients, selling out an Olympic ad inventory. Four years at NAVER CLOUD shipping computer-vision SDKs and an enterprise RAG platform to 30M+ users taught me to take the machine apart: datasets, eval design, retrieval pipelines, even camera ISPs.",
+      "ko": "세일즈가 되는 PM으로 시작했습니다 — 비전 AI SDK의 가격을 정하고, 엔터프라이즈 고객을 닫고, 올림픽 광고 인벤토리를 완판시키면서요. NAVER CLOUD에서 4년간 컴퓨터 비전 SDK와 엔터프라이즈 RAG 플랫폼을 3천만 명 이상의 유저에게 출시하며, 데이터셋 · 평가 설계 · 검색 파이프라인 · 카메라 ISP까지 기계를 직접 뜯어보는 법을 배웠습니다.",
+      "ja": "売れるPMとして始まった — ビジョンAI SDKの価格を決め、エンタープライズ顧客をクローズし、五輪広告インベントリを完売させながら。NAVER CLOUDでの4年間、コンピュータビジョンSDKとエンタープライズRAGプラットフォームを3,000万人以上のユーザーに出荷し、データセット · 評価設計 · 検索パイプライン · カメラISPまで、機械を分解して理解する術を学んだ。",
+      "es": "Empecé como una product manager que sabía vender — poniendo precio a SDKs de visión, cerrando clientes enterprise, agotando un inventario publicitario olímpico. Cuatro años en NAVER CLOUD lanzando SDKs de visión por computadora y una plataforma RAG empresarial a 30M+ usuarios me enseñaron a desarmar la máquina: datasets, diseño de evaluaciones, pipelines de retrieval, hasta ISPs de cámara."
     },
     "p2": {
-      "en": "I ship products that move business metrics — revenue, retention, market share — and obsess over the operational craft behind them. Korean · English · Japanese · Spanish. Worked in KR, JP, MX, ES, DO.",
-      "ko": "매출 · 리텐션 · 시장 점유율 같은 비즈니스 숫자를 움직이는 프로덕트, 그리고 그 뒤에서 돌아가는 오퍼레이션의 디테일을 중요하게 생각합니다. 한국어 · 영어 · 일본어 · 스페인어를 사용하며, 한국 · 일본 · 멕시코 · 스페인 · 도미니카공화국에서 일한 경험이 있습니다.",
-      "ja": "売上 · リテンション · マーケットシェアといったビジネス数値を実際に動かすプロダクトと、その裏側のオペレーションを大切にしています。韓国語 · 英語 · 日本語 · スペイン語。韓国 · 日本 · メキシコ · スペイン · ドミニカ共和国で働いた経験あり。",
-      "es": "Envío productos que mueven métricas de negocio — ingresos, retención, cuota de mercado — y cuido la artesanía operativa detrás. Coreano · inglés · japonés · español. Experiencia en KR, JP, MX, ES, DO."
+      "en": "Now I close the loop myself: when I see a problem worth solving, I design the agent, orchestrate the system, and ship the code — report generators, inbox watchdogs, this very site. Strategy and execution in one person. Korean · English · Japanese · Spanish; worked across KR, JP, MX, ES, DO.",
+      "ko": "이제는 그 루프를 직접 닫습니다. 풀 가치가 있는 문제를 보면 에이전트를 설계하고, 시스템을 오케스트레이션하고, 코드를 직접 출시합니다 — 리포트 생성기, 받은편지함 감시 에이전트, 그리고 지금 보고 계신 이 사이트까지. 전략과 실행이 한 사람 안에 있습니다. 한국어 · 영어 · 일본어 · 스페인어를 쓰고, 한국 · 일본 · 멕시코 · 스페인 · 도미니카공화국에서 일했습니다.",
+      "ja": "今はそのループを自分で閉じる。解く価値のある問題を見つけたら、エージェントを設計し、システムをオーケストレーションし、コードを自ら出荷する — レポート生成機、受信箱の見張り役、そしてこのサイト自体。戦略と実行がひとりの中にある。韓国語 · 英語 · 日本語 · スペイン語。韓国 · 日本 · メキシコ · スペイン · ドミニカ共和国での勤務経験。",
+      "es": "Ahora cierro el ciclo yo misma: cuando veo un problema que vale la pena resolver, diseño el agente, orquesto el sistema y entrego el código — generadores de informes, vigilantes de bandeja de entrada, este mismo sitio. Estrategia y ejecución en una sola persona. Coreano · inglés · japonés · español; experiencia en KR, JP, MX, ES, DO."
     },
     "tag": {
       "rev": {
@@ -780,10 +862,10 @@
         "es": "Diagnóstico de ingresos"
       },
       "cohort": {
-        "en": "Cohort Analysis",
-        "ko": "코호트 분석",
-        "ja": "コホート分析",
-        "es": "Análisis de cohortes"
+        "en": "Eval Design",
+        "ko": "평가 설계",
+        "ja": "評価設計",
+        "es": "Diseño de evaluaciones"
       },
       "sales": {
         "en": "Enterprise Sales",
@@ -808,16 +890,16 @@
     },
     "c1": {
       "h": {
-        "en": "Product & Planning",
-        "ko": "프로덕트 & 기획",
-        "ja": "プロダクト & 企画",
-        "es": "Producto & Planificación"
+        "en": "Product & Strategy",
+        "ko": "프로덕트 & 전략",
+        "ja": "プロダクト & 戦略",
+        "es": "Producto & Estrategia"
       },
       "p": {
-        "en": "Roadmap shaping · User journey mapping · Competitive matrix · Pricing strategy · Go-to-market · PRD & spec writing",
-        "ko": "로드맵 설계 · User Journey 매핑 · 경쟁사 매트릭스 · 프라이싱 전략 · GTM · PRD/스펙 작성",
-        "ja": "ロードマップ設計 · User Journeyマッピング · 競合マトリックス · プライシング戦略 · GTM · PRD/仕様策定",
-        "es": "Roadmap · User journey mapping · Matriz competitiva · Estrategia de precios · GTM · PRD y redacción de especificaciones"
+        "en": "Roadmap shaping · Pricing strategy · Go-to-market · Competitive matrix · User journey mapping · PRD & spec writing",
+        "ko": "로드맵 설계 · 프라이싱 전략 · GTM · 경쟁사 매트릭스 · User Journey 매핑 · PRD/스펙 작성",
+        "ja": "ロードマップ設計 · プライシング戦略 · GTM · 競合マトリックス · User Journeyマッピング · PRD/仕様策定",
+        "es": "Roadmap · Estrategia de precios · GTM · Matriz competitiva · User journey mapping · PRD y especificaciones"
       }
     },
     "c2": {
@@ -828,47 +910,47 @@
         "es": "IA & Datos"
       },
       "p": {
-        "en": "RAG pipelines · Prompt engineering · LLM evaluation (A/B qualitative) · HCX / OpenAI / Claude · Dataset planning & QA",
-        "ko": "RAG 파이프라인 · 프롬프트 엔지니어링 · LLM 정성 A/B 평가 · HCX / OpenAI / Claude · 데이터셋 설계 및 QA",
-        "ja": "RAGパイプライン · プロンプトエンジニアリング · LLM定性A/B評価 · HCX / OpenAI / Claude · データセット設計とQA",
-        "es": "Pipelines RAG · Prompt engineering · Evaluación A/B cualitativa de LLM · HCX / OpenAI / Claude · Diseño de datasets y QA"
+        "en": "RAG pipelines · Prompt & context engineering · LLM evaluation design · Dataset planning & QA · HCX / OpenAI / Claude",
+        "ko": "RAG 파이프라인 · 프롬프트/컨텍스트 엔지니어링 · LLM 평가 설계 · 데이터셋 설계 및 QA · HCX / OpenAI / Claude",
+        "ja": "RAGパイプライン · プロンプト/コンテキストエンジニアリング · LLM評価設計 · データセット設計とQA · HCX / OpenAI / Claude",
+        "es": "Pipelines RAG · Prompt & context engineering · Diseño de evaluación de LLM · Diseño de datasets y QA · HCX / OpenAI / Claude"
       }
     },
     "c3": {
       "h": {
-        "en": "Commercial",
-        "ko": "비즈니스",
-        "ja": "コマーシャル",
-        "es": "Comercial"
+        "en": "Agentic Engineering",
+        "ko": "에이전틱 엔지니어링",
+        "ja": "エージェンティックエンジニアリング",
+        "es": "Ingeniería agéntica"
       },
       "p": {
-        "en": "Revenue diagnostics · Cohort analysis · Enterprise B2B sales · Vendor & contract negotiation · Joint sales packaging",
-        "ko": "매출 진단 · 코호트 분석 · 엔터프라이즈 B2B 세일즈 · 외주/계약 협상 · 공동 세일즈 패키징",
-        "ja": "売上診断 · コホート分析 · エンタープライズB2Bセールス · ベンダー/契約交渉 · 共同セールスパッケージング",
-        "es": "Diagnóstico de ingresos · Análisis de cohortes · Ventas B2B empresariales · Negociación con proveedores/contratos · Paquetes de venta conjunta"
+        "en": "Agent design & orchestration · Claude Code · MCP · Python · JavaScript · Cron & webhook pipelines · GitHub API · Cloudflare Workers · Telegram bots",
+        "ko": "에이전트 설계 & 오케스트레이션 · Claude Code · MCP · Python · JavaScript · Cron/웹훅 파이프라인 · GitHub API · Cloudflare Workers · 텔레그램 봇",
+        "ja": "エージェント設計 & オーケストレーション · Claude Code · MCP · Python · JavaScript · Cron/Webhookパイプライン · GitHub API · Cloudflare Workers · Telegramボット",
+        "es": "Diseño y orquestación de agentes · Claude Code · MCP · Python · JavaScript · Pipelines cron & webhook · GitHub API · Cloudflare Workers · Bots de Telegram"
       }
     },
     "c4": {
       "h": {
-        "en": "Craft",
-        "ko": "툴 & 언어",
-        "ja": "ツール & 言語",
-        "es": "Herramientas & Idiomas"
+        "en": "Commercial & Craft",
+        "ko": "비즈니스 & 크래프트",
+        "ja": "コマーシャル & クラフト",
+        "es": "Comercial & Oficio"
       },
       "p": {
-        "en": "SQL · Figma · Tableau · Notion · Confluence · Cross-cultural storytelling (KR · EN · ES · JA)",
-        "ko": "SQL · Figma · Tableau · Notion · Confluence · 다국어 커뮤니케이션 (KR · EN · ES · JA)",
-        "ja": "SQL · Figma · Tableau · Notion · Confluence · 多言語ストーリーテリング (KR · EN · ES · JA)",
-        "es": "SQL · Figma · Tableau · Notion · Confluence · Storytelling intercultural (KR · EN · ES · JA)"
+        "en": "Revenue diagnostics · Enterprise B2B sales · Vendor & contract negotiation · SQL · Figma · Tableau · Cross-cultural storytelling (KR · EN · JA · ES)",
+        "ko": "매출 진단 · 엔터프라이즈 B2B 세일즈 · 외주/계약 협상 · SQL · Figma · Tableau · 다국어 스토리텔링 (KR · EN · JA · ES)",
+        "ja": "売上診断 · エンタープライズB2Bセールス · ベンダー/契約交渉 · SQL · Figma · Tableau · 多言語ストーリーテリング (KR · EN · JA · ES)",
+        "es": "Diagnóstico de ingresos · Ventas B2B empresariales · Negociación con proveedores · SQL · Figma · Tableau · Storytelling intercultural (KR · EN · JA · ES)"
       }
     }
   },
   "footer": {
     "brand": {
-      "en": "Made with care in Seoul, 2026",
-      "ko": "서울에서 정성껏 · 2026",
-      "ja": "ソウルで丁寧に · 2026",
-      "es": "Hecho con cuidado en Seúl, 2026"
+      "en": "Made with care (and agents) in Seoul, 2026",
+      "ko": "서울에서 정성껏, 에이전트와 함께 · 2026",
+      "ja": "ソウルで丁寧に、エージェントとともに · 2026",
+      "es": "Hecho con cuidado (y agentes) en Seúl, 2026"
     },
     "menu": {
       "en": "Menu",
@@ -914,16 +996,16 @@
     },
     "cta": {
       "h": {
-        "en": "More work, shipping soon.",
-        "ko": "새 프로젝트, 곧 공개됩니다.",
-        "ja": "新しい仕事、まもなく公開。",
-        "es": "Más trabajo, llegando pronto."
+        "en": "The next agent is already running.",
+        "ko": "다음 에이전트는 이미 돌아가고 있습니다.",
+        "ja": "次のエージェントはもう動いている。",
+        "es": "El siguiente agente ya está en marcha."
       },
       "p": {
-        "en": "Drop an email to be first when new reports go live.",
-        "ko": "이메일을 남겨주시면 새 리포트가 공개될 때 가장 먼저 알려드리겠습니다.",
-        "ja": "メールをいただければ、新しいレポート公開をいち早くお知らせします。",
-        "es": "Deja tu correo para ver los nuevos reportes antes que nadie."
+        "en": "Drop an email to be first when new systems and write-ups go live.",
+        "ko": "이메일을 남겨주시면 새 시스템과 리포트가 공개될 때 가장 먼저 알려드리겠습니다.",
+        "ja": "メールをいただければ、新しいシステムとレポートの公開をいち早くお知らせします。",
+        "es": "Deja tu correo para ver los nuevos sistemas y reportes antes que nadie."
       },
       "placeholder": {
         "en": "your@email.com",
