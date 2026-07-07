@@ -143,16 +143,6 @@ collections:
                   - { label: "Title", name: "title", widget: "string", i18n: true }
                   - { label: "Body", name: "body", widget: "text", i18n: true }
                   - { label: "Photo caption", name: "caption", widget: "string", i18n: true }
-              # DAN25
-              - label: "DAN25 Biz Lounge"
-                name: "dan"
-                widget: "object"
-                fields:
-                  - { label: "Kicker", name: "kicker", widget: "string", i18n: true }
-                  - { label: "Title", name: "title", widget: "string", i18n: true }
-                  - { label: "Body", name: "body", widget: "text", i18n: true }
-                  - { label: "Photo caption", name: "caption", widget: "string", i18n: true }
-
           # ---------------- Book nav ----------------
           - label: "Book nav bar"
             name: "booknav"
@@ -228,6 +218,4 @@ collections:
                 fields:
                   - { label: "Heading", name: "h", widget: "string", i18n: true }
                   - { label: "Paragraph", name: "p", widget: "text", i18n: true }
-                  - { label: "Email placeholder", name: "placeholder", widget: "string", i18n: true }
-                  - { label: "Thanks message", name: "thanks", widget: "string", i18n: true }
               - { label: "Copyright line", name: "copy", widget: "string", i18n: true }

@@ -312,10 +312,10 @@
         "es": "Competidores evaluados"
       },
       "stat3": {
-        "en": "MM invested",
-        "ko": "투입 MM",
-        "ja": "投入MM",
-        "es": "MM invertidos"
+        "en": "Eval win rate",
+        "ko": "평가 승률",
+        "ja": "評価勝率",
+        "es": "Tasa de victoria en eval"
       }
     },
     "launcher": {
@@ -432,32 +432,6 @@
         "es": "NAVER Shopping · Onboarding de vendedores"
       }
     },
-    "dan": {
-      "kicker": {
-        "en": "Event",
-        "ko": "이벤트",
-        "ja": "イベント",
-        "es": "Evento"
-      },
-      "title": {
-        "en": "DAN25 Biz Lounge — 200 partners, 90 minutes.",
-        "ko": "DAN25 Biz Lounge — 파트너 200명, 90분.",
-        "ja": "DAN25 Biz Lounge — パートナー200名、90分。",
-        "es": "DAN25 Biz Lounge — 200 socios, 90 minutos."
-      },
-      "body": {
-        "en": "Rebuilt a 200-partner event in 4 months: two core messages, three teams, a 20-person ops crew — and a run-of-show I wrote and called live, 90 minutes without a wobble.",
-        "ko": "파트너 200명 이벤트를 4개월 만에 다시 설계했습니다. 핵심 메시지 2개, 협업 팀 3곳, 오퍼레이션 크루 20명 — 런오브쇼를 직접 쓰고 현장에서 콜하며 90분을 흔들림 없이 끌고 갔습니다.",
-        "ja": "パートナー200名のイベントを4か月で再設計。コアメッセージ2つ、3チーム、20名のオペレーションクルー — 進行表を自ら書き、現場でコールしながら90分間、一度も崩れなかった。",
-        "es": "Reconstruí un evento de 200 socios en 4 meses: dos mensajes clave, tres equipos, un crew operativo de 20 personas — y un run of show que escribí y dirigí en vivo, 90 minutos sin un solo tropiezo."
-      },
-      "caption": {
-        "en": "DAN25 · Biz Lounge, Seoul",
-        "ko": "DAN25 · Biz Lounge, 서울",
-        "ja": "DAN25 · Biz Lounge, ソウル",
-        "es": "DAN25 · Biz Lounge, Seúl"
-      }
-    },
     "midv": {
       "kicker": {
         "en": "Data foundation",
@@ -508,58 +482,6 @@
         "ko": "Vertex AI · MLOps 벤치마크",
         "ja": "Vertex AI · MLOps ベンチマーク",
         "es": "Vertex AI · benchmark de MLOps"
-      }
-    },
-    "patent": {
-      "kicker": {
-        "en": "Competitive intelligence",
-        "ko": "경쟁사 리서치",
-        "ja": "競合インテリジェンス",
-        "es": "Inteligencia competitiva"
-      },
-      "title": {
-        "en": "SenseTime Patent Research — a taxonomy for reading the competition.",
-        "ko": "SenseTime 특허 리서치 — 경쟁사를 읽기 위한 분류 체계.",
-        "ja": "SenseTime 特許リサーチ — 競合を読むための分類体系。",
-        "es": "Investigación de patentes de SenseTime — una taxonomía para leer a la competencia."
-      },
-      "body": {
-        "en": "Designed a 4-domain × 8-category × 60+ keyword taxonomy so legal, modellers, and PM could commission SenseTime patent scans in one shared vocabulary — then mapped Clova Eyes' jittering / AR / recognition pain points onto it.",
-        "ko": "법무 · 모델러 · 기획이 같은 분류표 위에서 특허 조사를 주고받을 수 있도록, 4 도메인 × 8 세부 카테고리 × 60+ 영문 키워드 사전을 설계했습니다. 그 위에 Clova Eyes의 지터링 · AR · 얼굴 인식 난제를 직접 매핑했습니다.",
-        "ja": "法務・モデラー・PMが同じ分類表上で特許調査を依頼できるよう、4ドメイン×8サブカテゴリ×60+キーワードの辞書を設計。その上にClova Eyesのジッタリング · AR · 顔認識の難題をマッピングした。",
-        "es": "Diseñé una taxonomía de 4 dominios × 8 subcategorías × 60+ keywords para que legal, modelers y PM pudieran encargar búsquedas de patentes de SenseTime en un vocabulario común — y mapeé sobre ella los dolores técnicos de Clova Eyes."
-      },
-      "caption": {
-        "en": "SenseTime · patent taxonomy",
-        "ko": "SenseTime · 특허 분류 체계",
-        "ja": "SenseTime · 特許分類体系",
-        "es": "SenseTime · taxonomía de patentes"
-      }
-    },
-    "dataops": {
-      "kicker": {
-        "en": "Data pipeline",
-        "ko": "데이터 파이프라인",
-        "ja": "データパイプライン",
-        "es": "Pipeline de datos"
-      },
-      "title": {
-        "en": "Vision Data Operations — four tracks, one standard process.",
-        "ko": "Vision Data Operations — 4개 트랙, 하나의 표준 프로세스.",
-        "ja": "Vision Data Operations — 4トラック、1つの標準プロセス。",
-        "es": "Vision Data Operations — cuatro tracks, un proceso estándar."
-      },
-      "body": {
-        "en": "Ran four data tracks in parallel — Face/Hair Segmentation, Hair Matte, Body Keypoints, Datatang QA — and designed a 6-step task-agnostic process plus an in-house PT pipeline, so ops load stopped scaling with contract count. Systems thinking, before I ever called it that.",
-        "ko": "Segmentation · Hair Matte · Body Keypoints · Datatang 2차 검수 4개 트랙을 병렬 운영하며, 6단계 표준 프로세스와 사내 PT 파이프라인을 설계해 계약이 늘어도 운영 부담이 늘지 않게 만들었습니다. '시스템 설계'라고 부르기 전부터 하고 있던 시스템 설계입니다.",
-        "ja": "Segmentation・Hair Matte・Body Keypoints・Datatang検収の4トラックを並行運営。6ステップの標準プロセスと社内PTパイプラインを設計し、契約数に比例しない運用負荷を実現。『システム設計』と呼ぶ前からやっていたシステム設計だ。",
-        "es": "Ejecuté cuatro tracks de datos en paralelo — Face/Hair Segmentation, Hair Matte, Body Keypoints, QA de Datatang — y diseñé un proceso estándar de 6 pasos más un pipeline interno de PT, para que la carga operativa dejara de escalar con los contratos. Pensamiento de sistemas, antes de llamarlo así."
-      },
-      "caption": {
-        "en": "Vision Data Ops · vendor + PT pipeline",
-        "ko": "Vision Data Ops · 외주 + PT 파이프라인",
-        "ja": "Vision Data Ops · 外注+PT パイプライン",
-        "es": "Vision Data Ops · proveedor + pipeline PT"
       }
     },
     "camera": {
@@ -642,10 +564,10 @@
         "es": "Alerta del Mundial — un agente que nunca pierde un hilo."
       },
       "body": {
-        "en": "A sales lead was drowning in a 400-mail backlog, so I built the agent I couldn't buy: a local cron polls NAVER Works mail every 15 minutes, detects unanswered World Cup sponsorship threads, and pushes catch-up digests to Telegram. Designed, coded, and deployed end-to-end by me — zero threads dropped since.",
-        "ko": "400통씩 쌓이는 받은편지함에서 세일즈 리드가 스레드를 놓치고 있었습니다. 살 수 없다면 만들어야죠 — 로컬 cron이 15분마다 네이버웍스 메일을 폴링해 미회신 월드컵 스폰서십 스레드를 감지하고, 텔레그램으로 캐치업 다이제스트를 보냅니다. 설계부터 코드, 배포까지 전부 직접 — 이후 놓친 스레드는 0건입니다.",
-        "ja": "400通ずつ溜まる受信箱で、セールスリードがスレッドを見失っていた。買えないなら作るしかない — ローカルcronが15分ごとにNAVER Worksメールをポーリングし、未回答のワールドカップスポンサーシップスレッドを検知、Telegramにキャッチアップダイジェストを送信。設計からコード、デプロイまですべて自分で — 以来、取りこぼしたスレッドはゼロ。",
-        "es": "Un sales lead se ahogaba en una bandeja de 400 correos, así que construí el agente que no podía comprar: un cron local sondea el correo de NAVER Works cada 15 minutos, detecta hilos de patrocinio del Mundial sin responder y envía digests a Telegram. Diseñado, programado y desplegado de punta a punta por mí — cero hilos perdidos desde entonces."
+        "en": "A sales lead was drowning in a 400-mail backlog, so I built the agent I couldn't buy: a local cron polls NAVER Works mail every 15 minutes, detects unanswered World Cup sponsorship threads, and pushes catch-up digests to Telegram. Designed, coded, and deployed end-to-end by me.",
+        "ko": "400통씩 쌓이는 받은편지함에서 세일즈 리드가 스레드를 놓치고 있었습니다. 살 수 없다면 만들어야죠 — 로컬 cron이 15분마다 네이버웍스 메일을 폴링해 미회신 월드컵 스폰서십 스레드를 감지하고, 텔레그램으로 캐치업 다이제스트를 보냅니다. 설계부터 코드, 배포까지 전부 직접 만들었습니다.",
+        "ja": "400通ずつ溜まる受信箱で、セールスリードがスレッドを見失っていた。買えないなら作るしかない — ローカルcronが15分ごとにNAVER Worksメールをポーリングし、未回答のワールドカップスポンサーシップスレッドを検知、Telegramにキャッチアップダイジェストを送信。設計からコード、デプロイまですべて自分で作った。",
+        "es": "Un sales lead se ahogaba en una bandeja de 400 correos, así que construí el agente que no podía comprar: un cron local sondea el correo de NAVER Works cada 15 minutos, detecta hilos de patrocinio del Mundial sin responder y envía digests a Telegram. Diseñado, programado y desplegado de punta a punta por mí."
       }
     },
     "site": {
@@ -996,28 +918,16 @@
     },
     "cta": {
       "h": {
-        "en": "The next agent is already running.",
-        "ko": "다음 에이전트는 이미 돌아가고 있습니다.",
-        "ja": "次のエージェントはもう動いている。",
-        "es": "El siguiente agente ya está en marcha."
+        "en": "Need someone who ships strategy and code?",
+        "ko": "전략과 코드를 함께 출시할 사람이 필요하신가요?",
+        "ja": "戦略とコードを両方出荷できる人が必要ですか？",
+        "es": "¿Necesitas a alguien que entregue estrategia y código?"
       },
       "p": {
-        "en": "Drop an email to be first when new systems and write-ups go live.",
-        "ko": "이메일을 남겨주시면 새 시스템과 리포트가 공개될 때 가장 먼저 알려드리겠습니다.",
-        "ja": "メールをいただければ、新しいシステムとレポートの公開をいち早くお知らせします。",
-        "es": "Deja tu correo para ver los nuevos sistemas y reportes antes que nadie."
-      },
-      "placeholder": {
-        "en": "your@email.com",
-        "ko": "your@email.com",
-        "ja": "your@email.com",
-        "es": "tu@email.com"
-      },
-      "thanks": {
-        "en": "Thanks — talk soon ✿",
-        "ko": "감사합니다 — 곧 연락드리겠습니다 ✿",
-        "ja": "ありがとうございます — すぐにご連絡します ✿",
-        "es": "Gracias — hablamos pronto ✿"
+        "en": "Recruiting, collaborating, or comparing notes on agentic systems — my inbox is open.",
+        "ko": "채용, 협업, 혹은 에이전틱 시스템에 대한 대화 — 언제든 환영합니다.",
+        "ja": "採用、コラボレーション、エージェンティックシステムの情報交換 — いつでも歓迎します。",
+        "es": "Reclutamiento, colaboración o intercambio sobre sistemas agénticos — mi bandeja está abierta."
       }
     },
     "copy": {

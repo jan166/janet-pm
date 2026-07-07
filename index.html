@@ -1249,34 +1249,23 @@
     line-height: 1.5;
     margin-bottom: 14px;
   }
-  .foot-form {
+  .foot-links {
     display: flex;
-    align-items: center;
-    border-bottom: 0.5px solid rgba(251,244,221,0.4);
-    padding-bottom: 8px;
+    gap: 10px;
+    flex-wrap: wrap;
   }
-  .foot-form input {
-    flex: 1;
-    background: transparent;
-    border: none;
-    color: var(--paper);
-    font-family: var(--sans);
-    font-size: 14px;
-    padding: 6px 0;
-    outline: none;
-  }
-  .foot-form input::placeholder { color: rgba(251,244,221,0.5); }
-  .foot-form button {
+  .foot-btn {
+    display: inline-block;
     background: var(--paper);
     color: var(--coral);
-    border: none;
-    width: 32px; height: 32px;
-    border-radius: 50%;
-    cursor: pointer;
-    display: flex; align-items: center; justify-content: center;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 9px 18px;
+    border-radius: 999px;
     transition: transform 0.2s;
   }
-  .foot-form button:hover { transform: translateX(2px); }
+  .foot-btn:hover { transform: translateY(-1px); }
   .foot-base {
     margin-top: 36px;
     padding-top: 20px;
@@ -1539,7 +1528,7 @@
               <div class="block-stats">
                 <div><div class="sv">5</div><div class="sl" data-i18n="blocks.rag.stat1">Services</div></div>
                 <div><div class="sv">15+</div><div class="sl" data-i18n="blocks.rag.stat2">Competitors benched</div></div>
-                <div><div class="sv">10.9</div><div class="sl" data-i18n="blocks.rag.stat3">MM invested</div></div>
+                <div><div class="sv">9:1</div><div class="sl" data-i18n="blocks.rag.stat3">Eval win rate</div></div>
               </div>
             </div>
           </div>
@@ -1649,22 +1638,6 @@
           </a>
         </div>
 
-        <!-- DAN25 -->
-        <div class="block block-dan" data-category="events" data-report="reports/dan25.html">
-          <div class="photo-ph ph-plum">
-            <div class="ph-note" data-i18n="blocks.dan.caption">DAN25 · stage or lounge crowd</div>
-          </div>
-          <div>
-            <div class="block-kicker" data-i18n="blocks.dan.kicker">Off-script</div>
-            <div class="block-meta"><b>NAVER · DAN25</b><span>·</span><span>2025</span></div>
-            <h3 class="block-title" data-i18n="blocks.dan.title">DAN25 Biz Lounge — 200 partners, 90 minutes.</h3>
-            <p class="block-body" data-i18n="blocks.dan.body">A partner event rebuilt over four months with a 20-person ops crew. Two core messages, three teams, one run of show that held.</p>
-          </div>
-          <a class="arrow-link" aria-label="Open report">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M8 7h9v9"/></svg>
-          </a>
-        </div>
-
         <!-- STR — SALES TREND REPORT (agentic system) -->
         <div class="block block-str" data-category="agentic" data-report="reports/str-generator.html">
           <div class="photo-ph ph-tomato">
@@ -1690,7 +1663,7 @@
             <div class="block-kicker" data-i18n="blocks.wcup.kicker">Agentic system · in production</div>
             <div class="block-meta"><b>NAVER · Sales Planning</b><span>·</span><span>2026 —</span></div>
             <h3 class="block-title" data-i18n="blocks.wcup.title">World Cup alert — an agent that never loses a thread.</h3>
-            <p class="block-body" data-i18n="blocks.wcup.body">A sales lead was drowning in a 400-mail backlog, so I built the agent I couldn't buy: a local cron polls NAVER Works mail every 15 minutes, detects unanswered World Cup sponsorship threads, and pushes catch-up digests to Telegram. Designed, coded, and deployed end-to-end by me — zero threads dropped since.</p>
+            <p class="block-body" data-i18n="blocks.wcup.body">A sales lead was drowning in a 400-mail backlog, so I built the agent I couldn't buy: a local cron polls NAVER Works mail every 15 minutes, detects unanswered World Cup sponsorship threads, and pushes catch-up digests to Telegram. Designed, coded, and deployed end-to-end by me.</p>
           </div>
           <a class="arrow-link" aria-label="Open report">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M8 7h9v9"/></svg>
@@ -1708,38 +1681,6 @@
             <h3 class="block-title" data-i18n="blocks.site.title">This site — a portfolio that proves its own thesis.</h3>
             <p class="block-body" data-i18n="blocks.site.body">Spec'd like a PM, built by orchestrating coding agents: a 4-language content model in a single JSON, an inline editor that commits straight to GitHub, a Decap CMS admin, and a Cloudflare Worker handling OAuth. No frameworks, no build step — designed, directed, and shipped through agentic coding sessions.</p>
           </div>
-        </div>
-
-        <!-- SENSETIME PATENT RESEARCH -->
-        <div class="block block-data" data-category="data" data-report="reports/sensetime-patent-research.html">
-          <div class="photo-ph ph-rose">
-            <div class="ph-note" data-i18n="blocks.patent.caption">SenseTime · patent taxonomy</div>
-          </div>
-          <div>
-            <div class="block-kicker" data-i18n="blocks.patent.kicker">Competitive intelligence</div>
-            <div class="block-meta"><b>NAVER CLOUD · Clova Visual AI</b><span>·</span><span>2022</span></div>
-            <h3 class="block-title" data-i18n="blocks.patent.title">SenseTime Patent Research — a taxonomy for reading the competition.</h3>
-            <p class="block-body" data-i18n="blocks.patent.body">A 4-domain × 8-category × 60+ keyword taxonomy designed so legal, modellers, and PM could request SenseTime patent scans in a single shared vocabulary — and map Clova Eyes' jittering / AR / recognition pain points onto it.</p>
-          </div>
-          <a class="arrow-link" aria-label="Open report">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M8 7h9v9"/></svg>
-          </a>
-        </div>
-
-        <!-- VISION DATA OPERATIONS -->
-        <div class="block block-data" data-category="data" data-report="reports/vision-data-ops.html">
-          <div class="photo-ph ph-forest">
-            <div class="ph-note" data-i18n="blocks.dataops.caption">Vision Data Ops · vendor + PT pipeline</div>
-          </div>
-          <div>
-            <div class="block-kicker" data-i18n="blocks.dataops.kicker">Data pipeline</div>
-            <div class="block-meta"><b>NAVER CLOUD · Clova Visual AI</b><span>·</span><span>2022</span></div>
-            <h3 class="block-title" data-i18n="blocks.dataops.title">Vision Data Operations — four tracks, one standard process.</h3>
-            <p class="block-body" data-i18n="blocks.dataops.body">Ran Face/Hair Segmentation · Hair Matte · Body Keypoints · Datatang QA in parallel. Stood up a 6-step task-agnostic process and an in-house PT pipeline so the ops load didn't scale with the number of contracts.</p>
-          </div>
-          <a class="arrow-link" aria-label="Open report">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M8 7h9v9"/></svg>
-          </a>
         </div>
 
         <!-- CAMERA & IMAGE PROCESSING RESEARCH -->
@@ -1935,14 +1876,13 @@
         </ul>
       </div>
       <div class="foot-cta">
-        <h3 data-i18n="footer.cta.h">The next agent is already running.</h3>
-        <p data-i18n="footer.cta.p">Drop an email to be first when new systems and write-ups go live.</p>
-        <form class="foot-form" onsubmit="event.preventDefault(); this.querySelector('input').value=''; this.querySelector('input').placeholder= (window.__i18n && window.__i18n.footer.cta.thanks) || 'Thanks — talk soon ✿';">
-          <input type="email" placeholder="your@email.com" data-i18n-placeholder="footer.cta.placeholder" required/>
-          <button type="submit" title="Subscribe">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-          </button>
-        </form>
+        <h3 data-i18n="footer.cta.h">Need someone who ships strategy and code?</h3>
+        <p data-i18n="footer.cta.p">Recruiting, collaborating, or comparing notes on agentic systems — my inbox is open.</p>
+        <div class="foot-links">
+          <a class="foot-btn" href="mailto:janettt16@gmail.com">Email →</a>
+          <a class="foot-btn" href="https://linkedin.com/in/hyoju-cheong" target="_blank" rel="noopener">LinkedIn →</a>
+          <a class="foot-btn" href="CV_Hyoju_Cheong_202601.pdf" target="_blank" data-i18n="footer.resume">Résumé (PDF)</a>
+        </div>
       </div>
     </div>
     <div class="foot-base">
@@ -1988,7 +1928,7 @@
     { id: 'highlights', i18n: 'highlights', match: b => b.dataset.highlight === '1' },
     { id: 'product',    i18n: 'product',    match: b => b.dataset.category === 'ai' },
     { id: 'data',       i18n: 'data',       match: b => b.dataset.category === 'data' },
-    { id: 'commercial', i18n: 'commercial', match: b => b.dataset.category === 'sales' || b.dataset.category === 'events' || b.dataset.category === 'growth' },
+    { id: 'commercial', i18n: 'commercial', match: b => b.dataset.category === 'sales' || b.dataset.category === 'growth' },
     { id: 'agentic',    i18n: 'agentic',    match: b => b.dataset.category === 'agentic' }
   ];
 
@@ -2080,11 +2020,6 @@
       const v = t(el.getAttribute('data-i18n-placeholder'), lang);
       if (typeof v === 'string') el.placeholder = v;
     });
-
-    // For the newsletter form success message
-    window.__i18n = {
-      footer: { cta: { thanks: t('footer.cta.thanks', lang) || 'Thanks — talk soon ✿' } }
-    };
 
     document.getElementById('langCurrent').textContent = lang.toUpperCase();
     document.querySelectorAll('.lang-menu button').forEach(b => {
